@@ -1,3 +1,2 @@
-booktemplate.aux
-booktemplate.log
-booktemplate.pdf
+booktemplate.*
+!booktemplate.tex
