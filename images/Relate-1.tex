@@ -1,0 +1,160 @@
+\documentclass[crop,tikz]{standalone}
+
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{comment}
+\usepackage[dvipsnames]{xcolor}
+
+\usepackage{tikz}
+\usepackage{pgfplots, pgfplotstable}
+\usetikzlibrary{positioning, fit, shapes.geometric, bending, decorations.text, matrix, intersections}
+\usetikzlibrary{pgfplots.groupplots}
+\usepgfplotslibrary{colorbrewer, fillbetween}
+
+\pgfplotsset{
+    compat=1.15,
+}
+
+\definecolor{origsteel}{HTML}{4682B4}
+\definecolor{npgcpurple}{HTML}{7B2CBF}
+\definecolor{tvaered}{HTML}{D62728}
+\definecolor{copgangreen}{HTML}{2CA02C}
+
+\begin{document}
+
+\begin{tikzpicture}
+\begin{axis}[
+    ylabel={$a$},
+    xlabel={$b$},
+    axis x line*=bottom,
+    axis y line*=left,
+    ymin=0,
+    xmin=0,
+    xmax=8,
+    ymax=8,
+    width=10cm,
+    height=5.5cm,
+    scaled y ticks=false,
+    clip=false,
+    % legend pos=north west,
+    % legend style={font=\small},
+    legend style={
+    at={(0.02,0.98)},
+    anchor=north west,
+    font=\small
+},
+    xtick=\empty,
+    ytick=\empty,
+    every axis plot/.append style={
+        line width = 2, mark size=1pt}
+]
+
+% Sigmoid-like curve
+\addplot+[
+    mark=no,
+    color=origsteel,
+    smooth
+] coordinates {
+(0.0, 0.6)
+(0.5, 0.6)
+(1.0, 0.725)
+(1.5, 1.05)
+(2.0, 2.0)
+(3.0, 3.0)
+(4.0, 4.0)
+(5.0, 5.0)
+(6.0, 6.0)
+(6.5, 6.95)
+(7.0, 7.275)
+(7.5, 7.4)
+(8.0, 7.4)
+};
+
+% Reference line y = x
+\addplot+[
+    mark=no,
+    color=npgcpurple,
+    dotted
+] coordinates {
+    (0,0)
+    (8,8)
+};
+
+% Table points (observed linear regime)
+\addplot+[
+    only marks,
+    color=copgangreen,
+    mark=diamond*,
+    mark size=2pt
+] coordinates {
+    (2.04, 1.97)
+    (2.48, 2.53)
+    (3.02, 2.96)
+    (3.55, 3.48)
+    (3.98, 4.05)
+    (4.51, 4.47)
+    (5.03, 4.98)
+    (5.47, 5.56)
+    (6.02, 5.95)
+};
+
+% New measurement point
+\addplot+[
+    only marks,
+    color=tvaered,
+    mark=*,
+    mark size=2pt
+] coordinates {
+    (0.1,0.6)
+};
+
+% Known regime (tested range ~ 2 to 6)
+\addplot [
+    fill=origsteel,
+    fill opacity=0.1,
+    draw=none
+] coordinates {
+    (1.8,0) (6.2,0) (6.2,8) (1.8,8)
+} -- cycle;
+
+% Unknown regime (left side)
+\addplot [
+    fill=tvaered,
+    fill opacity=0.1,
+    draw=none
+] coordinates {
+    (0,0) (1.8,0) (1.8,8) (0,8)
+} -- cycle;
+
+% Unknown regime (right side)
+\addplot [
+    fill=tvaered,
+    fill opacity=0.1,
+    draw=none
+] coordinates {
+    (6.2,0) (8,0) (8,8) (6.2,8)
+} -- cycle;
+
+
+
+\legend{Actual relation, Predicted relation, Old Measurements, New measurement}
+\node[
+    anchor=south east,
+    draw=black,
+    fill=white,
+    font=\small,
+    inner sep=2.5pt
+] at (rel axis cs:0.98,0.04) {
+\begin{tikzpicture}
+    \fill[origsteel, fill opacity=0.2, draw=black] (0,0) rectangle (0.28,0.18);
+    \node[right] at (0.38,0.09) {Known regime};
+
+    \fill[tvaered, fill opacity=0.2, draw=black] (0,-0.70) rectangle (0.28,-0.52);
+    \node[right] at (0.38,-0.61) {Unknown regime};
+\end{tikzpicture}
+};
+\end{axis}
+\end{tikzpicture}
+
+\end{document}

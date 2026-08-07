@@ -1,0 +1,145 @@
+\documentclass[crop,tikz]{standalone}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{positioning}
+\pgfplotsset{compat=1.15}
+
+\definecolor{origsteel}{HTML}{4682B4}
+\definecolor{npgcpurple}{HTML}{7B2CBF}
+\definecolor{tvaered}{HTML}{D62728}
+
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+    axis x line*=bottom,
+    axis y line*=left,
+    ymin=0,
+    xmin=0,
+    xmax=8,
+    ymax=8,
+    width=10cm,
+    height=5.5cm,
+    scaled y ticks=false,
+    clip=false,
+    legend style={
+        at={(0.02,0.98)},
+        anchor=north west,
+        font=\small
+    },
+    xtick=\empty,
+    ytick=\empty,
+    every axis plot/.append style={
+        line width=2, mark size=1pt
+    }
+]
+
+
+
+
+% --- Solid parabola: launch to ground impact ---
+% y = -1/3*(x-1)^2 + 3, zero at x=4
+\addplot+[
+    mark=no,
+    color=origsteel,
+    smooth,
+    solid
+] coordinates {
+    (1.0, 3.0)
+    (1.5, 2.917)
+    (2.0, 2.667)
+    (2.5, 2.25)
+    (3.0, 1.667)
+    (3.5, 0.917)
+    (4.0, 0.0)
+};
+
+\addplot+[
+    mark=no,
+    color=origsteel,
+    smooth,
+    forget plot,
+    solid
+] coordinates {
+    (4.0, 0.0)
+    (4.5, 0.9167)
+    (5.0, 1.6667)
+    (5.5, 2.2500)
+    (6.0, 2.6667)
+    (6.5, 2.9167)
+    (7.0, 3.0000)
+};
+
+% --- Dashed parabola: continues underground (y < 0) ---
+% Same formula y = -1/3*(x-1)^2 + 3, continuing past x=4
+\addplot+[
+    mark=no,
+    color=npgcpurple,
+    smooth,
+    dashed
+] coordinates {
+    (1.0,  3.0000)
+    (1.5,  2.9167)
+    (2.0,  2.6667)
+    (2.5,  2.2500)
+    (3.0,  1.6667)
+    (3.5,  0.9167)
+    (3.8,  0.3867)
+    (4.0,  0.0000)
+    (4.2, -0.4133)
+    (4.5, -1.0833)
+    (4.8, -1.8133)
+    (5.0, -2.3333)
+};
+
+
+% Ground line
+\addplot+[
+    mark=no,
+    color=black,
+    solid,
+    line width=1.5
+] coordinates {
+    (0,0)(8,0)
+};
+
+% Ball at launch point
+\addplot[
+    only marks,
+    color=tvaered,
+    mark=*,
+    mark size=4pt
+] coordinates {
+    (1.0, 3.0)
+};
+% Impact point
+\addplot[
+    only marks,
+    color=tvaered,
+    mark=*,
+    forget plot,
+    mark size=4pt
+] coordinates {
+    (4.0, 0.0)
+};
+% End point
+\addplot[
+    only marks,
+    color=tvaered,
+    mark=*,
+    forget plot,
+    mark size=4pt
+] coordinates {
+    (7.0, 3.0000)
+};
+
+% Height indicator
+\draw[dashed, gray] (axis cs:1.0, 0) -- (axis cs:1.0, 3.0);
+\draw[<->, gray] (axis cs:0.7, 0) -- (axis cs:0.7, 3.0)
+    node[midway, left, font=\small] {$h$};
+
+\legend{Real trajectory, Predicted trajectory, Floor, Ball}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}
