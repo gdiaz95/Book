@@ -1,0 +1,12 @@
+Names: When a scientist first appears, give their full name and a brief explanation of who they are. After that, use their last name consistently so readers can follow the references.
+
+Relativity and LIGO: In the train and light example, explain what each observer sees before drawing the conclusion. Then make the LIGO connection explicit: a passing gravitational wave stretches and squeezes space itself, changing the distances the light travels.
+
+Noise versus error: Define the terms separately. Noise is a disturbance that adds unwanted variation to a measurement; error is the difference between the measured value and the true value. Noise can cause error, but the two terms are not interchangeable.
+
+Page 105 example easy please.
+
+When you say it is not this, it is that maybe no one was actually thinking the first thing. The previous one, so maybe do a full pass on the book, rewriting this. 
+
+
+When models break chapter felt repetitive for her ...
