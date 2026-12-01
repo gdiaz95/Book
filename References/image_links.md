@@ -1,8 +1,24 @@
-https://courses.lumenlearning.com/wmopen-mathforliberalarts/chapter/early-counting-systems/
+## Counting-1.png (Ch. 1, Fig. 1.1: one-to-one correspondence)
+- Source: "Early Counting Systems," *Mathematics for the Liberal Arts*, Lumen Learning (Figure 1, tally sticks matched to horses)
+- URL: https://courses.lumenlearning.com/wmopen-mathforliberalarts/chapter/early-counting-systems/
+- Original course: *Mathematics for the Liberal Arts I*, Extended Learning Institute of Northern Virginia Community College
+- License: CC BY (stated for the page text). No separate credit or license is given for the image itself.
+- Accessed: 2026-11-30
 
-https://planetarchaeology.co.uk/maya-number-system/
+## Counting-2.png (Ch. 1, Fig. 1.2: Maya numerals 0–19)
+- Source: "Maya Number System," Planet Archaeology (Fig. 2.1, "Maya numerals - bar-and-dot notation")
+- URL: https://planetarchaeology.co.uk/maya-number-system/
+- Author: Dr Patrice Bonnafoux. The site credits all illustrations to him "unless otherwise stated," and this one has no other credit.
+- License: none stated. Page footer: "© 2026 Planet Archaeology Ltd." Permission needed to reprint, or redraw (the chart is easy to recreate).
+- Accessed: 2026-11-30
 
-https://www.newscientist.com/article/2252097-strange-fast-moving-clouds-of-gas-may-be-suffocating-the-milky-way/
+## Counting-3.png (Ch. 1, Fig. 1.3: stars, gas and dust in a galaxy)
+- Source: New Scientist, "Strange fast-moving clouds of gas may be suffocating the Milky Way"
+- URL: https://www.newscientist.com/article/2252097-strange-fast-moving-clouds-of-gas-may-be-suffocating-the-milky-way/
+- Author / date / image credit: TODO, could not be retrieved automatically (site blocks fetching). Check the photo credit line under the image.
+- Note: the image looks like a Hubble Space Telescope photo. If the credit is ESA/Hubble & NASA, the original is CC BY 4.0 and can be cited directly from esahubble.org instead of New Scientist.
+- License: TODO
+- Accessed: 2026-11-30
 _________________________________________________________________________
 
 ChatGPT
