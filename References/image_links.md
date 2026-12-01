@@ -19,11 +19,21 @@
 - Note: the image looks like a Hubble Space Telescope photo. If the credit is ESA/Hubble & NASA, the original is CC BY 4.0 and can be cited directly from esahubble.org instead of New Scientist.
 - License: TODO
 - Accessed: 2026-11-30
+
+## Model-1.png (Ch. 2, Fig. 2.1: two water drops merging)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Model-2.png (Ch. 2, Fig. 2.2: phases of a total solar eclipse, nine-photo composite)
+- Source: "Why Isn't There an Eclipse Every Month?" (page 2, "Solar Eclipses"), *Bringing the Universe to America's Classrooms*, GBH / PBS LearningMedia
+- URL: https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/2
+- Credits page: https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/credits/
+- Credit line: "©2018 WGBH Educational Foundation. All Rights Reserved. Rick Fienberg / TravelQuest International / Wilderness Travel"
+- License: All Rights Reserved. Permission needed from GBH or the photographer, or replace with a freely licensed eclipse sequence (e.g. NASA, public domain).
+- Accessed: 2026-12-01
+
 _________________________________________________________________________
-
-ChatGPT
-
-https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/2 
 
 ChatGPT
 
