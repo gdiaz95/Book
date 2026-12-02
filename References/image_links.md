@@ -33,13 +33,24 @@
 - License: All Rights Reserved. Permission needed from GBH or the photographer, or replace with a freely licensed eclipse sequence (e.g. NASA, public domain).
 - Accessed: 2026-12-01
 
+## Quantities_1.png (Ch. 3, Fig. 3.1: faded apple labeled 0.2 kg)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Quantities_2.png (Ch. 3, Fig. 3.2: box with rotation arrows)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Quantities_3.png (Ch. 3, Fig. 3.3: two people on the same side of a 6/9, both saying "6")
+- Found via: Phillip Hamilton, "Does This Meme Show A Six Or A Nine? The Answer To The Viral Debate Explained," Know Your Meme, March 22, 2024
+- URL: https://trending.knowyourmeme.com/editorials/guides/does-this-meme-show-a-six-or-a-nine-the-answer-to-the-viral-debate-explained
+- This figure is our own redraw, based on the 6/9 comic. The article attributes the original strip to Russian artist Igor Vorobyov, "purportedly" from 1972.
+- Credit suggestion: "Redrawn after the 6/9 comic attributed to Igor Vorobyov (c. 1972)."
+- Accessed: 2026-12-02
+
 _________________________________________________________________________
-
-ChatGPT
-
-ChatGPT
-
-https://trending.knowyourmeme.com/editorials/guides/does-this-meme-show-a-six-or-a-nine-the-answer-to-the-viral-debate-explained 
 
 https://www.sciencefriday.com/articles/the-sands-of-earth-and-beyond/ plus gemini
 
