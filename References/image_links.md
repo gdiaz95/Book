@@ -50,11 +50,28 @@
 - Credit suggestion: "Redrawn after the 6/9 comic attributed to Igor Vorobyov (c. 1972)."
 - Accessed: 2026-12-02
 
+## Scale-1.png (Ch. 4, Fig. 4.1: beach from above + one magnified grain)
+- Composite of two images (per original notes: Science Friday + Gemini).
+- Left (beach): likely generated with Gemini (AI image). TODO confirm.
+- Right (single grain): most likely Gary Greenberg's photo of Moon sand from the Sea of Tranquility, magnified 520 times. Caption on the source: "Moon sand collected from the Sea of Tranquility. Magnified 520 times. (This image was first published in Microscopy and Microanalysis in 2011)". Credit: "Gary Greenberg/The Secrets of Sand". Matched by caption, TODO confirm visually.
+  - Found in: Chau Tu, "The Sands Of Earth, And Beyond," Science Friday, August 3, 2016. URL: https://www.sciencefriday.com/articles/the-sands-of-earth-and-beyond/
+  - License: none stated, © Gary Greenberg. Permission needed (or replace with a freely licensed sand-grain micrograph).
+- Accessed: 2026-12-03
+
+## Scale-2.png (Ch. 4, Fig. 4.2: bacterium on a chip, 2003 vs 2025 transistor, virus)
+- Own illustration, based on an idea from Marques Brownlee, "I shrunk down into an M5 chip," YouTube (MKBHD). Credited in a footnote in the text.
+- Video URL: https://www.youtube.com/watch?v=Jh9pFp1oM7E
+- TODO: the file currently in images/ is a screenshot from the video, used as a placeholder. Replace with the self-made version before publishing.
+- Accessed: 2026-12-03
+
+## Scale-3.png (Ch. 4, Fig. 4.3: Everest from the air + Earth from space)
+- Left (Everest): "Mount Everest as seen from Drukair2 PLW edit.jpg", Wikimedia Commons, derived from a photo by shrimpo1967 (2006). License: CC BY-SA 2.0, attribution required ("shrimpo1967, CC BY-SA 2.0"), and the derived figure should carry the same license note.
+  - URL: https://en.wikipedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg
+- Right (Earth): "Earth from Space," NASA Earth Observatory, Image of the Day, October 17, 2000. Credit: "Image created by Reto Stöckli, Nazmi El Saleous, and Marit Jentoft-Nilsen, NASA GSFC." NASA imagery is generally free to use with credit.
+  - URL: https://science.nasa.gov/earth/earth-observatory/earth-from-space-885/
+- Accessed: 2026-12-03
+
 _________________________________________________________________________
-
-https://www.sciencefriday.com/articles/the-sands-of-earth-and-beyond/ plus gemini
-
-https://science.nasa.gov/earth/earth-observatory/earth-from-space-885/ https://en.wikipedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg 
 
 tikz
 
