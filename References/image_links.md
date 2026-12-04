@@ -59,7 +59,7 @@
 - Accessed: 2026-12-03
 
 ## Scale-2.png (Ch. 4, Fig. 4.2: bacterium on a chip, 2003 vs 2025 transistor, virus)
-- Own illustration, based on an idea from Marques Brownlee, "I shrunk down into an M5 chip," YouTube (MKBHD). Credited in a footnote in the text.
+- Own illustration, based on an idea from Marques Brownlee, "I shrunk down into an M5 chip," YouTube (MKBHD). Credited in the Image Credits section at the end of the book.
 - Video URL: https://www.youtube.com/watch?v=Jh9pFp1oM7E
 - TODO: the file currently in images/ is a screenshot from the video, used as a placeholder. Replace with the self-made version before publishing.
 - Accessed: 2026-12-03
@@ -71,11 +71,19 @@
   - URL: https://science.nasa.gov/earth/earth-observatory/earth-from-space-885/
 - Accessed: 2026-12-03
 
+## Relate-1.pdf (Ch. 5, Fig. 5.1: tested vs. untested range for a = b)
+- Own figure, made with TikZ/pgfplots. Source file: images/Relate-1.tex (compiled to images/Relate-1.pdf).
+- License: own work, no credit needed.
+
+## Relate-2.png (Ch. 5, Fig. 5.2: black hole with glowing accretion disk, seen edge-on)
+- Source: "Black Hole Accretion Disk Visualization" (ID 13326), NASA Scientific Visualization Studio, released September 25, 2019
+- URL: https://svs.gsfc.nasa.gov/13326
+- Visualizer: Jeremy Schnittman (NASA/GSFC). Requested credit: "NASA's Goddard Space Flight Center." Credit line used by Science News: "Jeremy Schnittman/NASA's Goddard Space Flight Center."
+- Found via: Maria Temming, "NASA's new black hole visualizations showcase how gravity warps light," Science News, September 27, 2019. URL: https://www.sciencenews.org/article/nasa-new-black-hole-visualizations-showcase-how-gravity-warps-light
+- License: no license stated on the page. NASA imagery is generally free to use with credit (see https://www.nasa.gov/multimedia/guidelines/index.html).
+- Accessed: 2026-12-04
+
 _________________________________________________________________________
-
-tikz
-
-https://www.sciencenews.org/article/nasa-new-black-hole-visualizations-showcase-how-gravity-warps-light
 
 Chat GPT
 
