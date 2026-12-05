@@ -83,13 +83,22 @@
 - License: no license stated on the page. NASA imagery is generally free to use with credit (see https://www.nasa.gov/multimedia/guidelines/index.html).
 - Accessed: 2026-12-04
 
+## Commitments-1.png (Ch. 6, Fig. 6.1: balance scale with V on one pan and RI on the other)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Commitments-2.png (Ch. 6, Fig. 6.2: eight famous equations, F = ma, Schrödinger, Maxwell, Einstein, ΔS > 0)
+- Source: TODO confirm. Original notes say "Recipe", which doesn't match the current image (probably an earlier image that was replaced). The image looks like typeset LaTeX, likely made by the author.
+- Note: the second law of thermodynamics is usually written ΔS ≥ 0; the image shows ΔS > 0.
+- License: own work if self-made.
+
+## Commitments-3.png (Ch. 6, Fig. 6.3: light pulse in a train seen from outside (diagonal d1) and inside (vertical d2))
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
 _________________________________________________________________________
-
-Chat GPT
-
-Recipe
-
-Chat GPT
 
 https://en.wikipedia.org/wiki/Luminiferous_aether 
 

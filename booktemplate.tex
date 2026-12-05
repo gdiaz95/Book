@@ -368,70 +368,70 @@ This is what a differential equation does. It tells us how change happens locall
 The step from isolated quantities to relations marks a transition in understanding. We move from cataloging the world to explaining it. Mathematics becomes less about recording what is present and more about capturing how things change together. From this point on, equations are no longer optional. They become the natural language for expressing how quantities hold each other in place. Writing one is a guess about how the world could behave. The guess is ours, built from our thoughts and our choices, and the world is not obliged to follow either.
 
 \chapter{Equations as Commitments}
-% your text here
-%
-An equation is often introduced as a compact way to express a relationship. But this description is incomplete. An equation does more than summarize a pattern; it commits us to specific expectations about how quantities must behave together. To write an equation is to take a stand. When we write:
+An equation is often introduced as a compact way to express a relationship. That is true, but it leaves something out. An equation also commits us to specific expectations about how quantities must behave together. To write an equation is to take a stand. It is still a guess, but a guess we agree to be held to. When we write:
 
 \begin{equation}
     V=IR
 \end{equation}
 
-We are relating three physical, measurable quantities: $V$, the voltage, which is the electrical ``push'' that drives charges through a circuit; $I$, the current, which is the rate at which charge flows; and $R$, the resistance, which measures how much the material opposes that flow. These symbols are not abstract; they stand for quantities that can be measured in the real world, allowing us to test experimentally whether this relationship holds.
+\noindent we are relating three physical, measurable quantities: $V$, the voltage, which is the electrical ``push'' that drives charges through a circuit; $I$, the current, which is the rate at which charge flows; and $R$, the resistance, which measures how much the material opposes that flow. The 1.5 volts printed on a household battery is the size of that push. Each of these symbols stands for something we can measure with an instrument, which lets us test whether this relationship holds.
 
-We can read this equation like a balance. If one side changes, the other side must adjust to keep things consistent. For example, if $I = 2$ and $R = 3$, then $V = 6$. If the current increases to $I = 4$ while $R$ stays the same, then $V$ must increase to $12$. The equation does not allow any other outcome.
+We can read this equation like a balance, as Figure~\ref{fig:VRI} shows. If one side changes, the other side must adjust to keep things consistent. For example, if $I = 2$ and $R = 3$, then $V = 6$. If the current increases to $I = 4$ while $R$ stays the same, then $V$ must increase to $12$. The equation does not allow any other outcome.
 
-This also lets us see different relationships. If $V$ stays fixed, the balance must still hold. For instance, if $V = 12$ and $R = 3$, then $I = 4$. But if $R$ increases to $6$, then $I$ must decrease to $2$ to keep $V$ the same. One goes up, the other goes down. In this situation, current and resistance are inversely related.
+This also lets us see different relationships. If $V$ stays fixed, the balance must still hold. For instance, if $V = 12$ and $R = 3$, then $I = 4$. But if $R$ increases to $6$, then $I$ must decrease to $2$ to keep $V$ the same. One goes up, the other goes down. In this situation, current and resistance are inversely related: when one doubles, the other is cut in half.
 
-\begin{figure}[h]
+\begin{figure}[t]
     \centering
-    \includegraphics[width=0.8\linewidth]{images/Commitments-1.png}
+    \includegraphics[width=0.5\linewidth]{images/Commitments-1.png}
     \caption{The equation $V = IR$ as a balance: changes in current and resistance must combine to match the voltage.}
     \label{fig:VRI}
 \end{figure}
 
-By trying different numbers, we begin to see the pattern: some quantities rise together, others trade off against each other. The equation is not just a rule; it is a structure we can explore. And what is surprising is that, in many real systems and under the right conditions, the world actually behaves according to this simple balance.
+By trying different numbers, we begin to see the pattern: some quantities rise together, others trade off against each other. Beyond a rule, the equation becomes a structure we can explore. And what is surprising is that, in many real systems and under the right conditions, the world actually behaves according to this simple balance. The relation is known as Ohm's law, after Georg Ohm, the German physicist who measured it in the 1820s.
 
-We are not saying that three symbols look similar. We are asserting that whenever one quantity changes, the other two must respond in a precise and predictable way. We are declaring a constraint on reality. From that moment on, the equation can be tested, challenged, and broken. This is what distinguishes equations from loose associations.
-A trend can tolerate exceptions. An equation cannot. If the quantities do not behave as declared, the equation is conceptually wrong. Something assumed to be constant was not. Something ignored mattered after all. Every equation, therefore, carries responsibility. It claims that certain influences can be neglected, that certain interactions do not matter, and that the remaining structure is sufficient to describe the situation. These claims are not mathematical necessities. They are judgments about the world. This is why equations are powerful and dangerous at the same time.
+When we write $V = IR$, we are asserting that whenever one quantity changes, the other two must respond in a precise and predictable way. We are declaring a constraint on reality. From that moment on, the equation can be tested, challenged, and broken. This is what distinguishes equations from loose associations.
 
-When the commitments they encode match reality, equations compress vast amounts of information into a simple form. They allow prediction, control, and explanation. When those commitments fail, the same equation misleads; not because mathematics is flawed, but because the commitment was misplaced. 
+A trend can tolerate exceptions. An equation cannot. If the quantities do not behave as declared, the equation is wrong. Something assumed to be constant was not. Something ignored mattered after all. Every equation, therefore, carries responsibility. It claims that certain influences can be neglected, that certain interactions do not matter, and that the remaining structure is sufficient to describe the situation. Mathematics alone cannot guarantee these claims. They are judgments about the world. This is why equations are powerful and dangerous at the same time.
 
-A familiar example is a phone battery. It is tempting to think that battery percentage decreases at a steady rate; that using your phone for one hour always consumes the same amount of charge. This is an implicit equation: $\text{battery used} = \text{rate} \times \text{time}$. But in practice, the rate is not constant. Watching video, running apps, or losing signal can drain the battery faster. As the battery gets low, the behavior can change again. The simple equation fails, not because arithmetic is wrong, but because the assumption of a constant rate was never truly valid.
+When the commitments they encode match reality, equations compress vast amounts of information into a simple form. They allow prediction, control, and explanation. When those commitments fail, the same equation misleads. The mathematics is still correct. The commitment was misplaced.
 
-Importantly, equations do not hide their assumptions. They expose them. Each term represents a quantity chosen as relevant. Each operation specifies how that quantity is allowed to interact with others. What is absent from the equation is just as important as what is present. Absence is a statement: this does not matter here. This is why equations are honest tools. They do not pretend to be universally true. They hold only under the conditions for which their commitments were justified. Outside those conditions, they fail, and that failure is informative. It tells us which assumptions can no longer be maintained. 
+A familiar example is a phone battery. It is tempting to think that battery percentage decreases at a steady rate; that using your phone for one hour always consumes the same amount of charge. This is an implicit equation: $\text{battery used} = \text{rate} \times \text{time}$. But in practice, the rate is not constant. Watching video, running apps, or losing signal can drain the battery faster. As the battery gets low, the behavior can change again. The simple equation fails because the assumption of a constant rate was only partially valid.
 
-Equations also enforce consistency across situations. If the same equation applies in different contexts, it implies that the same underlying structure is at work. This is why physics values equations that survive changes of perspective or environment. Such survival is both elegant and evidence. A simple analogy is a recipe. If doubling all the ingredients produces the same dish at a larger scale, it suggests that the relationships between ingredients are consistent. The recipe works for two people or for ten because the underlying structure holds. If it fails when scaled, something was missing or incorrectly assumed. In the same way, when an equation continues to work across different conditions, it signals that it is capturing something real about how the world is organized.
+Equations put many of their assumptions in plain sight. Each term represents a quantity chosen as relevant. Each operation specifies how that quantity is allowed to interact with others. What is absent from the equation is just as important as what is present. Absence is a statement: this does not matter here. This is why equations are honest tools. They do not pretend to be universally true. They hold only under the conditions for which their commitments were justified. Outside those conditions, they fail, and that failure is informative. It tells us which assumptions can no longer be maintained. 
 
-\begin{figure}[h]
+Equations also enforce consistency across situations. If the same equation applies in different contexts, it implies that the same underlying structure is at work. This is why physics values equations that survive changes of perspective or environment. Such survival is elegant, and it is also evidence. A simple analogy is a recipe. If doubling all the ingredients produces the same dish at a larger scale, it suggests that the relationships between ingredients are consistent. The recipe works for two people or for ten because the underlying structure holds. If it fails when scaled, something was missing or incorrectly assumed. In the same way, when an equation continues to work across different conditions, it signals that it is capturing something real about how the world is organized. Figure~\ref{fig:formulas} gathers some of the equations that have passed this test most often.
+
+\begin{figure}[t]
     \centering
-    \includegraphics[width=0.8\linewidth]{images/Commitments-2.png}
-    \caption{A collection of important equations. They may look complex at first, but each one is simply a compact way of expressing a clear and testable relationship about the world.}
+    \includegraphics[width=0.9\linewidth]{images/Commitments-2.png}
+    \caption{Some of the most tested equations in physics: Newton's law of motion, the equation of quantum mechanics, Maxwell's four equations of electricity and magnetism, Einstein's equation of gravity, and the second law of thermodynamics, which says that disorder in the universe never decreases. They may look complex at first, but each one is a compact, testable statement about the world.}
     \label{fig:formulas}
 \end{figure}
 
-At the same time, equations demand discipline from those who use them. Once an equation is accepted, its consequences must be accepted as well. You cannot choose which predictions to keep and which to ignore. To adopt an equation is to accept all of its implications, even when they are inconvenient. This is where mathematics departs from storytelling. Stories can be adjusted as they go. Equations cannot. Once written, they must answer to reality. Either the world behaves as committed, or the equation must be revised or abandoned. For this reason, equations are not the endpoint of understanding. They are checkpoints. Each equation marks a moment where a set of assumptions has been made explicit and subjected to test. 
+At the same time, equations demand discipline from those who use them. Once an equation is accepted, its consequences must be accepted as well, even when they are inconvenient. You cannot choose which predictions to keep and which to ignore. This is where mathematics departs from storytelling. Stories can be adjusted as they go. Equations cannot. Once written, they must answer to reality. Either the world behaves as committed, or the equation must be revised or abandoned. For this reason, equations are not the endpoint of understanding. They are checkpoints. Each equation marks a moment where a set of assumptions has been made explicit and subjected to test. One of the most famous examples began with a single commitment about light and ended up changing what we mean by time.
 
-Einstein began with a simple but radical commitment: light is self-propagating; it does not need a medium to travel through. Because of this, he proposed that its speed should be the same for all observers, no matter how they are moving. To explore the consequences, imagine two observers: one standing still outside a train, and one inside a moving train. Both observe a beam of light traveling between a flashlight and a detector on the roof.
+Einstein began with a simple but radical commitment: light can travel through empty space on its own, without anything to carry it. Because of this, he proposed that its speed should be the same for all observers, no matter how they are moving. To explore the consequences, imagine two observers: one standing still outside a train, and one inside a moving train. A flashlight on the floor of the train sends a short pulse of light up to a detector on the roof. This is a single event. It really happens, and both observers watch it happen. What differs is where each of them stands while watching.
 
-Let observer 1 be the person outside the train and observer 2 be the person inside the train. Each observer measures the time and distance using the same idea: $v = \frac{d}{t}$, where $d$ is the distance the light travels and $t$ is the time it takes. Because the speed of light $v$ is the same for both observers, we must have
-\[
- v_\text{light}=\frac{d_1}{t_1} = \frac{d_2}{t_2}.
-\]
+Start with the passenger. For them, the train is at rest. The flashlight and the detector stay in the same place, so the light goes straight up. The path is short and vertical. Now take the person standing outside. During the brief moment the light is traveling, the train moves forward. By the time the light reaches the roof, the detector has moved ahead of where the pulse started. To meet it, the light must travel along a slanted path, which is longer. Figure~\ref{fig:beam} shows both views. Same pulse, two standpoints, two different paths.
 
-However, the distances are not the same. The observer inside the train sees the light travel straight up and down between the flashlight and the mirror. The observer outside the train sees the light follow a longer, diagonal path because the train is moving while the light travels. This means $d_1 > d_2$, as seen in \ref{fig:beam}.
-
-\begin{figure}[h]
+\begin{figure}[t]
     \centering
-    \includegraphics[width=0.8\linewidth]{images/Commitments-3.png}
+    \includegraphics[width=0.95\linewidth]{images/Commitments-3.png}
     \caption{Two perspectives of the same light beam: the observer inside the train (right) sees a vertical path, while the observer outside (left) sees a longer, diagonal path due to the train's motion.}
     \label{fig:beam}
 \end{figure}
 
-If the distances are different, then the times cannot be the same. To keep the equation balanced, the observer who sees the longer path must also measure a longer time. In other words, $t_1 > t_2$. This means that more time passes for the outside observer than for the one on the train. So the person on the train experiences less time, ages less, and is therefore younger than the observer outside if they reunite.
+Here the old picture of the world and the new one part ways. In the old picture, time is the same for everyone. Both observers agree on how long the pulse took to go from the flashlight to the detector. Then, if the person outside sees a longer path in the same amount of time, the light must be moving faster for them. Time stays fixed, and the speed changes.
 
-By accepting the single assumption that the speed of light is the same for all observers, we are forced to accept an unexpected consequence: time itself is not the same for everyone. Different observers measure different times for the same event. It is a real feature of the world, confirmed by experiment and used in technologies like GPS.
+Einstein's commitment turns this around. The speed of light is fixed, the same for both observers. Let observer 1 be the person outside the train and observer 2 be the passenger. Each observer measures the time and distance using the same idea: $v = \frac{d}{t}$, where $d$ is the distance the light travels and $t$ is the time it takes. Since both must find the same speed,
+\[
+ v_\text{light}=\frac{d_1}{t_1} = \frac{d_2}{t_2}.
+\]
+But we have just seen that the outside observer's path is longer: $d_1 > d_2$. A longer path at the same speed can only mean one thing: the trip took longer. So the person outside measures more time for the same pulse than the passenger does, $t_1 > t_2$. Speed stays fixed, and time changes.
 
-Progress in science does not come from accumulating equations, but from refining the commitments they encode. Seen this way, equations are not cold or abstract. They are precise of belief about how the world works; beliefs that are precise enough to be proven wrong.
+The consequence is unexpected: time itself is not the same for everyone. Different observers measure different times for the same event. It is a real feature of the world, confirmed by experiment. It is part of the reason the GPS satellites we met earlier need their clocks corrected.
+
+Progress in science comes less from piling up new equations than from refining the commitments they encode. Seen this way, equations are far from cold or abstract. They are guesses about how the world works, stated precisely enough to be proven wrong.
 
 \chapter{Tested, Not Proven}
 
@@ -1710,6 +1710,8 @@ Perhaps that is what mathematics and physics ultimately give us: not a way to st
 \item[Figure~\ref{fig:transistor-scale}] Illustration based on an idea from the video ``I shrunk down into an M5 chip'' by Marques Brownlee (MKBHD, YouTube).
 \item[Figure~\ref{fig:scale}] Everest: shrimpo1967, CC BY-SA 2.0, via Wikimedia Commons. Earth: Reto St\"ockli, Nazmi El Saleous, and Marit Jentoft-Nilsen, NASA Goddard Space Flight Center.
 \item[Figure~\ref{fig:black-hole}] Jeremy Schnittman / NASA's Goddard Space Flight Center.
+\item[Figure~\ref{fig:VRI}] AI-generated image (ChatGPT).
+\item[Figure~\ref{fig:beam}] AI-generated image (ChatGPT).
 \end{description}
 
 
