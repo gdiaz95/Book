@@ -98,13 +98,26 @@
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
+## Tested-1.png (Ch. 7, Fig. 7.1: aether wind streaming past the Earth's orbit, spring and fall)
+- Source: "AetherWind.svg," Wikimedia Commons (lead image of the Wikipedia article "Luminiferous aether")
+- URL: https://commons.wikimedia.org/wiki/File:AetherWind.svg
+- Author: Cronholm144 (own work), uploaded June 29, 2007; current version September 17, 2017
+- License: multi-licensed, GFDL 1.2+ or CC BY-SA 3.0/2.5/2.0/1.0 (choose one). Using CC BY-SA 3.0: attribution "Cronholm144, CC BY-SA 3.0, via Wikimedia Commons" is required.
+- Accessed: 2026-12-06
+
+## Tested-2.png (Ch. 7, Fig. 7.2: patient asks "Am I sick?", doctor with a rapid test answers with uncertainty)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Tested-3.png (Ch. 7, Fig. 7.3: ATLAS candidate event, pp → H(→bb) + W(→μν), Run 338712, 2017-10-19)
+- Found via: Symmetry Magazine, "LHC scientists detect most-favored Higgs decay"
+- URL: https://www.symmetrymagazine.org/article/lhc-scientists-detect-most-favored-higgs-decay
+- Original: ATLAS Experiment event display. Credit line: "ATLAS Experiment © CERN".
+- License: TODO confirm. The Symmetry page blocks automated fetching. ATLAS public event displays are generally released under CC BY 4.0 with credit "ATLAS Experiment © CERN"; check the ATLAS public results page or CERN Document Server for this event.
+- Accessed: 2026-12-06
+
 _________________________________________________________________________
-
-https://en.wikipedia.org/wiki/Luminiferous_aether 
-
-Chat GPT
-
-https://www.symmetrymagazine.org/article/lhc-scientists-detect-most-favored-higgs-decay?language_content_entity=und 
 
 Chat GPT
 
