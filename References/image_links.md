@@ -117,13 +117,21 @@
 - License: TODO confirm. The Symmetry page blocks automated fetching. ATLAS public event displays are generally released under CC BY 4.0 with credit "ATLAS Experiment © CERN"; check the ATLAS public results page or CERN Document Server for this event.
 - Accessed: 2026-12-06
 
+## Change-1.png (Ch. 8, Fig. 8.2: man by a "Manhattan" sign, ride-app car says "I'm here in Brooklyn!")
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Change-2.png (Ch. 8, Fig. 8.1: function as a claw machine, input 4, output 16)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Change-3.pdf (Ch. 8, Fig. 8.3: ball trajectory, predicted parabola vs. real bounce)
+- Own figure, made with TikZ/pgfplots. Source file: images/Change-3.tex (compiled to images/Change-3.pdf).
+- License: own work, no credit needed.
+
 _________________________________________________________________________
-
-Chat GPT
-
-Chat GPT
-
-tikz
 
 Chat GPT
 
