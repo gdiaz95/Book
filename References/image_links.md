@@ -131,13 +131,26 @@
 - Own figure, made with TikZ/pgfplots. Source file: images/Change-3.tex (compiled to images/Change-3.pdf).
 - License: own work, no credit needed.
 
+## Cycles-1.png (Ch. 9, Fig. 9.1: bee born in spring)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Cycles-2.png (Ch. 9, Fig. 9.2: Life Cycle of the Sun, birth to white dwarf, 0–14 billion years)
+- Source: "All About the Sun," NASA Space Place (file life-cycle-of-the-sun.en.png)
+- URL: https://spaceplace.nasa.gov/all-about-the-sun/en/
+- Credit line: "Credit: NASA/JPL-Caltech"
+- License: free to use under the NASA Media Usage Guidelines and the JPL Image Use Policy (https://spaceplace.nasa.gov/image-use).
+- Accessed: 2026-12-07
+
+## Cycles-3.png (Ch. 9, Fig. 9.3: electron cloud, glowing lobes)
+- Source: MSNucleus, "Atomic Theory," Lesson 1, page 7 (image atom2.jpg, captioned 'Electron "cloud"')
+- URL: https://www.msnucleus.org/membership/html/jh/physical/atomictheory/lesson1/atomic1g.html
+- Credit / license: none given on the page, and no copyright statement. Original source unknown.
+- TODO: replace with a freely licensed orbital image (e.g. a public-domain or CC orbital rendering on Wikimedia Commons), or redraw. The current image cannot be credited properly.
+- Accessed: 2026-12-07
+
 _________________________________________________________________________
-
-Chat GPT
-
-https://spaceplace.nasa.gov/all-about-the-sun/en/ 
-
-https://www.msnucleus.org/membership/html/jh/physical/atomictheory/lesson1/atomic1g.html 
 
 https://byjus.com/physics/changing-the-period-of-a-pendulum/ 
 
