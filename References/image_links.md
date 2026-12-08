@@ -150,13 +150,25 @@
 - TODO: replace with a freely licensed orbital image (e.g. a public-domain or CC orbital rendering on Wikimedia Commons), or redraw. The current image cannot be credited properly.
 - Accessed: 2026-12-07
 
+## Uncertainty-1.png (Ch. 10, Fig. 10.1: pendulum on a stand swinging between two extremes)
+- Found via: BYJU'S, "Changing the period of a pendulum"
+- URL: https://byjus.com/physics/changing-the-period-of-a-pendulum/
+- Credit / license: not checked. BYJU'S is a commercial education site, and the drawing looks like a stock vector illustration. Reuse is probably not permitted without a license.
+- TODO: replace with a freely licensed pendulum drawing (e.g. Wikimedia Commons, public domain) or redraw. A simple pendulum is easy to draw in TikZ.
+- Accessed: 2026-12-08
+
+## Uncertainty-2.png (Ch. 10, Fig. 10.2: the same car, sharp with a short exposure and blurred with a long one)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Uncertainty-3.png (Ch. 10, Fig. 10.3: classroom of scattered scores + teacher with a bell curve)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Edited by the author: the mean label was corrected from "≈ 80" to "≈ 70" to match the curve (2026-12-08).
+- Created: date unknown
+
 _________________________________________________________________________
-
-https://byjus.com/physics/changing-the-period-of-a-pendulum/ 
-
-ChatGPT
-
-ChatGPT
 
 https://www.northernquest.com/casino/table-games/roulette 
 
