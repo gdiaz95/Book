@@ -168,16 +168,29 @@
 - Edited by the author: the mean label was corrected from "≈ 80" to "≈ 70" to match the curve (2026-12-08).
 - Created: date unknown
 
+## Will-1.png (Ch. 11, Fig. 11.1: roulette wheel with ball)
+- Found via: Northern Quest Resort & Casino, roulette page
+- URL: https://www.northernquest.com/casino/table-games/roulette
+- Credit / license: none stated. A casino marketing photo, so reuse is probably not permitted without permission.
+- TODO: ask for permission or replace with a freely licensed roulette photo (e.g. Wikimedia Commons).
+- Accessed: 2026-12-09
+
+## Will-2.png (Ch. 11, Fig. 11.2: Jupiter hurling lightning, with Juno, under the dome with the eagle; vault of the Sala dei Giganti, Giulio Romano, Palazzo Te, Mantua)
+- Source: Wikimedia Commons, photo by Sailko (cropped screenshot by the author, 2026-12-09)
+- URL: https://commons.wikimedia.org/wiki/File:Giulio_romano_e_rinaldo_mantovano,_caduta_dei_giganti,_1532-35,_02_giove.jpg
+- License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Commercial use and modification allowed with attribution, a license link, and a note of changes ("cropped").
+- Artwork: Giulio Romano and Rinaldo Mantovano, vault of the Sala dei Giganti, 1532–1535. Public domain.
+- Photo taken: 2017-12-31
+- Replaces the earlier Dreamstime stock photo (ID 259523693 © Memedesimo), which is no longer used.
+- TODO: for print quality, crop from the original full-resolution file (5472 x 3648) instead of a screenshot.
+- Accessed: 2026-12-09
+
+## Will-3.png (Ch. 11, Fig. 11.3: aerial view of a mountain river through pine forest)
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
 _________________________________________________________________________
-
-https://www.northernquest.com/casino/table-games/roulette 
-
-
-https://www.dreamstime.com/fall-giants-giulio-romano-mantua-october-detail-frescoes-sala-dei-giganti-palazzo-te-mantua-italy-image259523693 
-ID <a href="https://www.dreamstime.com/fall-giants-giulio-romano-mantua-october-detail-frescoes-sala-dei-giganti-palazzo-te-mantua-italy-image259523693">259523693</a> © 
-<a href="https://www.dreamstime.com/memedesimo_info">Memedesimo</a> | <a href="https://www.dreamstime.com/">Dreamstime.com</a>
-
-ChatGPT
 
 https://imgflip.com/memegenerator/20007896/cmon-do-something
 
