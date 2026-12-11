@@ -1,4 +1,5 @@
 ## Counting-1.png (Ch. 1, Fig. 1.1: one-to-one correspondence)
+
 - Source: "Early Counting Systems," *Mathematics for the Liberal Arts*, Lumen Learning (Figure 1, tally sticks matched to horses)
 - URL: https://courses.lumenlearning.com/wmopen-mathforliberalarts/chapter/early-counting-systems/
 - Original course: *Mathematics for the Liberal Arts I*, Extended Learning Institute of Northern Virginia Community College
@@ -6,6 +7,7 @@
 - Accessed: 2026-11-30
 
 ## Counting-2.png (Ch. 1, Fig. 1.2: Maya numerals 0–19)
+
 - Source: "Maya Number System," Planet Archaeology (Fig. 2.1, "Maya numerals - bar-and-dot notation")
 - URL: https://planetarchaeology.co.uk/maya-number-system/
 - Author: Dr Patrice Bonnafoux. The site credits all illustrations to him "unless otherwise stated," and this one has no other credit.
@@ -13,6 +15,7 @@
 - Accessed: 2026-11-30
 
 ## Counting-3.png (Ch. 1, Fig. 1.3: stars, gas and dust in a galaxy)
+
 - Source: New Scientist, "Strange fast-moving clouds of gas may be suffocating the Milky Way"
 - URL: https://www.newscientist.com/article/2252097-strange-fast-moving-clouds-of-gas-may-be-suffocating-the-milky-way/
 - Author / date / image credit: TODO, could not be retrieved automatically (site blocks fetching). Check the photo credit line under the image.
@@ -21,11 +24,13 @@
 - Accessed: 2026-11-30
 
 ## Model-1.png (Ch. 2, Fig. 2.1: two water drops merging)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Model-2.png (Ch. 2, Fig. 2.2: phases of a total solar eclipse, nine-photo composite)
+
 - Source: "Why Isn't There an Eclipse Every Month?" (page 2, "Solar Eclipses"), *Bringing the Universe to America's Classrooms*, GBH / PBS LearningMedia
 - URL: https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/2
 - Credits page: https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/credits/
@@ -34,16 +39,19 @@
 - Accessed: 2026-12-01
 
 ## Quantities_1.png (Ch. 3, Fig. 3.1: faded apple labeled 0.2 kg)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Quantities_2.png (Ch. 3, Fig. 3.2: box with rotation arrows)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Quantities_3.png (Ch. 3, Fig. 3.3: two people on the same side of a 6/9, both saying "6")
+
 - Found via: Phillip Hamilton, "Does This Meme Show A Six Or A Nine? The Answer To The Viral Debate Explained," Know Your Meme, March 22, 2024
 - URL: https://trending.knowyourmeme.com/editorials/guides/does-this-meme-show-a-six-or-a-nine-the-answer-to-the-viral-debate-explained
 - This figure is our own redraw, based on the 6/9 comic. The article attributes the original strip to Russian artist Igor Vorobyov, "purportedly" from 1972.
@@ -51,6 +59,7 @@
 - Accessed: 2026-12-02
 
 ## Scale-1.png (Ch. 4, Fig. 4.1: beach from above + one magnified grain)
+
 - Composite of two images (per original notes: Science Friday + Gemini).
 - Left (beach): likely generated with Gemini (AI image). TODO confirm.
 - Right (single grain): most likely Gary Greenberg's photo of Moon sand from the Sea of Tranquility, magnified 520 times. Caption on the source: "Moon sand collected from the Sea of Tranquility. Magnified 520 times. (This image was first published in Microscopy and Microanalysis in 2011)". Credit: "Gary Greenberg/The Secrets of Sand". Matched by caption, TODO confirm visually.
@@ -59,12 +68,14 @@
 - Accessed: 2026-12-03
 
 ## Scale-2.png (Ch. 4, Fig. 4.2: bacterium on a chip, 2003 vs 2025 transistor, virus)
+
 - Own illustration, based on an idea from Marques Brownlee, "I shrunk down into an M5 chip," YouTube (MKBHD). Credited in the Image Credits section at the end of the book.
 - Video URL: https://www.youtube.com/watch?v=Jh9pFp1oM7E
 - TODO: the file currently in images/ is a screenshot from the video, used as a placeholder. Replace with the self-made version before publishing.
 - Accessed: 2026-12-03
 
 ## Scale-3.png (Ch. 4, Fig. 4.3: Everest from the air + Earth from space)
+
 - Left (Everest): "Mount Everest as seen from Drukair2 PLW edit.jpg", Wikimedia Commons, derived from a photo by shrimpo1967 (2006). License: CC BY-SA 2.0, attribution required ("shrimpo1967, CC BY-SA 2.0"), and the derived figure should carry the same license note.
   - URL: https://en.wikipedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg
 - Right (Earth): "Earth from Space," NASA Earth Observatory, Image of the Day, October 17, 2000. Credit: "Image created by Reto Stöckli, Nazmi El Saleous, and Marit Jentoft-Nilsen, NASA GSFC." NASA imagery is generally free to use with credit.
@@ -72,10 +83,12 @@
 - Accessed: 2026-12-03
 
 ## Relate-1.pdf (Ch. 5, Fig. 5.1: tested vs. untested range for a = b)
+
 - Own figure, made with TikZ/pgfplots. Source file: images/Relate-1.tex (compiled to images/Relate-1.pdf).
 - License: own work, no credit needed.
 
 ## Relate-2.png (Ch. 5, Fig. 5.2: black hole with glowing accretion disk, seen edge-on)
+
 - Source: "Black Hole Accretion Disk Visualization" (ID 13326), NASA Scientific Visualization Studio, released September 25, 2019
 - URL: https://svs.gsfc.nasa.gov/13326
 - Visualizer: Jeremy Schnittman (NASA/GSFC). Requested credit: "NASA's Goddard Space Flight Center." Credit line used by Science News: "Jeremy Schnittman/NASA's Goddard Space Flight Center."
@@ -84,21 +97,25 @@
 - Accessed: 2026-12-04
 
 ## Commitments-1.png (Ch. 6, Fig. 6.1: balance scale with V on one pan and RI on the other)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Commitments-2.png (Ch. 6, Fig. 6.2: eight famous equations, F = ma, Schrödinger, Maxwell, Einstein, ΔS > 0)
+
 - Source: TODO confirm. Original notes say "Recipe", which doesn't match the current image (probably an earlier image that was replaced). The image looks like typeset LaTeX, likely made by the author.
 - Note: the second law of thermodynamics is usually written ΔS ≥ 0; the image shows ΔS > 0.
 - License: own work if self-made.
 
 ## Commitments-3.png (Ch. 6, Fig. 6.3: light pulse in a train seen from outside (diagonal d1) and inside (vertical d2))
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Tested-1.png (Ch. 7, Fig. 7.1: aether wind streaming past the Earth's orbit, spring and fall)
+
 - Source: "AetherWind.svg," Wikimedia Commons (lead image of the Wikipedia article "Luminiferous aether")
 - URL: https://commons.wikimedia.org/wiki/File:AetherWind.svg
 - Author: Cronholm144 (own work), uploaded June 29, 2007; current version September 17, 2017
@@ -106,11 +123,13 @@
 - Accessed: 2026-12-06
 
 ## Tested-2.png (Ch. 7, Fig. 7.2: patient asks "Am I sick?", doctor with a rapid test answers with uncertainty)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Tested-3.png (Ch. 7, Fig. 7.3: ATLAS candidate event, pp → H(→bb) + W(→μν), Run 338712, 2017-10-19)
+
 - Found via: Symmetry Magazine, "LHC scientists detect most-favored Higgs decay"
 - URL: https://www.symmetrymagazine.org/article/lhc-scientists-detect-most-favored-higgs-decay
 - Original: ATLAS Experiment event display. Credit line: "ATLAS Experiment © CERN".
@@ -118,25 +137,30 @@
 - Accessed: 2026-12-06
 
 ## Change-1.png (Ch. 8, Fig. 8.2: man by a "Manhattan" sign, ride-app car says "I'm here in Brooklyn!")
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Change-2.png (Ch. 8, Fig. 8.1: function as a claw machine, input 4, output 16)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Change-3.pdf (Ch. 8, Fig. 8.3: ball trajectory, predicted parabola vs. real bounce)
+
 - Own figure, made with TikZ/pgfplots. Source file: images/Change-3.tex (compiled to images/Change-3.pdf).
 - License: own work, no credit needed.
 
 ## Cycles-1.png (Ch. 9, Fig. 9.1: bee born in spring)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Cycles-2.png (Ch. 9, Fig. 9.2: Life Cycle of the Sun, birth to white dwarf, 0–14 billion years)
+
 - Source: "All About the Sun," NASA Space Place (file life-cycle-of-the-sun.en.png)
 - URL: https://spaceplace.nasa.gov/all-about-the-sun/en/
 - Credit line: "Credit: NASA/JPL-Caltech"
@@ -144,6 +168,7 @@
 - Accessed: 2026-12-07
 
 ## Cycles-3.png (Ch. 9, Fig. 9.3: electron cloud, glowing lobes)
+
 - Source: MSNucleus, "Atomic Theory," Lesson 1, page 7 (image atom2.jpg, captioned 'Electron "cloud"')
 - URL: https://www.msnucleus.org/membership/html/jh/physical/atomictheory/lesson1/atomic1g.html
 - Credit / license: none given on the page, and no copyright statement. Original source unknown.
@@ -151,6 +176,7 @@
 - Accessed: 2026-12-07
 
 ## Uncertainty-1.png (Ch. 10, Fig. 10.1: pendulum on a stand swinging between two extremes)
+
 - Found via: BYJU'S, "Changing the period of a pendulum"
 - URL: https://byjus.com/physics/changing-the-period-of-a-pendulum/
 - Credit / license: not checked. BYJU'S is a commercial education site, and the drawing looks like a stock vector illustration. Reuse is probably not permitted without a license.
@@ -158,17 +184,20 @@
 - Accessed: 2026-12-08
 
 ## Uncertainty-2.png (Ch. 10, Fig. 10.2: the same car, sharp with a short exposure and blurred with a long one)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
 ## Uncertainty-3.png (Ch. 10, Fig. 10.3: classroom of scattered scores + teacher with a bell curve)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Edited by the author: the mean label was corrected from "≈ 80" to "≈ 70" to match the curve (2026-12-08).
 - Created: date unknown
 
 ## Will-1.png (Ch. 11, Fig. 11.1: roulette wheel with ball)
+
 - Found via: Northern Quest Resort & Casino, roulette page
 - URL: https://www.northernquest.com/casino/table-games/roulette
 - Credit / license: none stated. A casino marketing photo, so reuse is probably not permitted without permission.
@@ -176,6 +205,7 @@
 - Accessed: 2026-12-09
 
 ## Will-2.png (Ch. 11, Fig. 11.2: Jupiter hurling lightning, with Juno, under the dome with the eagle; vault of the Sala dei Giganti, Giulio Romano, Palazzo Te, Mantua)
+
 - Source: Wikimedia Commons, photo by Sailko (cropped screenshot by the author, 2026-12-09)
 - URL: https://commons.wikimedia.org/wiki/File:Giulio_romano_e_rinaldo_mantovano,_caduta_dei_giganti,_1532-35,_02_giove.jpg
 - License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Commercial use and modification allowed with attribution, a license link, and a note of changes ("cropped").
@@ -186,19 +216,37 @@
 - Accessed: 2026-12-09
 
 ## Will-3.png (Ch. 11, Fig. 11.3: aerial view of a mountain river through pine forest)
+
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
-_________________________________________________________________________
+## Measure-1.png (Ch. 12, Fig. 12.1: stick figure poking the "SYSTEM" with a stick, "I need to perturb to measure")
 
-https://imgflip.com/memegenerator/20007896/cmon-do-something
+- Source: variation of the "le stick" / "c'mon do something" internet meme, made with the Imgflip meme generator
+- URL: https://imgflip.com/memegenerator/20007896/cmon-do-something
+- Credit / license: original artist unknown; no license stated. Text added and enlarged by the author.
+- Credits line: variation of an internet meme.
+- Accessed: 2026-12-11
 
-https://www.keysight.com/blogs/en/tech/rfmw/2018/12/10/accuracy-vs-precision-what-it-means-for-your-measurements 
+## Measure-2.png (Ch. 12, Fig. 12.2: two targets, "High Accuracy Results" and "High Precision Results")
 
-https://www.sciencenews.org/blog/science-ticker/virgo-detector-joins-ligo-search-gravitational-waves 
+- Found via: Keysight blog, "Accuracy vs. Precision: What It Means for Your Measurements" (2018-12-10)
+- URL: https://www.keysight.com/blogs/en/tech/rfmw/2018/12/10/accuracy-vs-precision-what-it-means-for-your-measurements
+- Credit / license: none stated. A company blog, so reuse is probably not permitted without permission.
+- TODO: redraw (simple to do in TikZ: two targets with marks) or ask Keysight for permission.
+- Accessed: 2026-12-11
 
-https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html 
+## Measure-3.png (Ch. 12, Fig. 12.3: aerial view of the Virgo detector, Cascina near Pisa, Italy)
+
+- Source: LIGO Caltech image gallery
+- URL: https://www.ligo.caltech.edu/image/ligo20170927e
+- Credit / license: The Virgo Collaboration / CC0 1.0 (public domain dedication)
+- Accessed: 2026-12-11
+
+---
+
+https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html
 
 ChatGPT
 
@@ -206,12 +254,12 @@ ChatGPT
 
 ChatGPT
 
-https://www.pinterest.com/pin/537335799271184823/ 
+https://www.pinterest.com/pin/537335799271184823/
 
 https://spaceexplored.com/2026/04/01/for-the-first-time-in-over-50-years-humans-are-on-their-way-to-the-moon/  Image: Jared Sanders / Space Explored
 
-https://www.facebook.com/groups/170302065952191/posts/277941118521618/ video https://www.youtube.com/watch?v=E43-CfukEgs 
-https://www.meisterdrucke.us/fine-art-prints/Giuseppe-Bezzuoli/1110330/Galileo-Galilei-Demonstrating-Law-of-Gravity-in-Presence-of-Giovanni-De%27-Medici.html 
+https://www.facebook.com/groups/170302065952191/posts/277941118521618/ video https://www.youtube.com/watch?v=E43-CfukEgs
+https://www.meisterdrucke.us/fine-art-prints/Giuseppe-Bezzuoli/1110330/Galileo-Galilei-Demonstrating-Law-of-Gravity-in-Presence-of-Giovanni-De%27-Medici.html
 
 ChatGPT
 
@@ -219,7 +267,7 @@ ChatGPT
 
 ChatGPT
 
-https://www.bizjournals.com/buffalo/news/2022/12/05/restaurants-technology-self-order-kiosks-robots.html 
+https://www.bizjournals.com/buffalo/news/2022/12/05/restaurants-technology-self-order-kiosks-robots.html
 
 ChatGPT
 
@@ -237,20 +285,20 @@ Korea picture
 
 Fire taken from me
 
-https://monmouthjetcenter.com/electric-aircrafts-the-future-of-aviation/3d-illustration-of-flight-evolution/ 
+https://monmouthjetcenter.com/electric-aircrafts-the-future-of-aviation/3d-illustration-of-flight-evolution/
 
-https://www.newsweek.com/behind-curve-netflix-ending-light-experiment-mark-sargent-documentary-movie-1343362 
+https://www.newsweek.com/behind-curve-netflix-ending-light-experiment-mark-sargent-documentary-movie-1343362
 
 https://www.youtube.com/watch?v=6nQhZWOdJ9k
 
 https://oem.com.mx/elsoldemexico/cultura/crater-de-chicxulub-el-dia-en-que-pemex-descubrio-el-meteorito-en-yucatan-que-acabo-con-los-dinosaurios-13082609 IEcologiaUNAM
 
-https://www.nationalgeographicla.com/ciencia/2022/08/extincion-de-los-dinosaurios-sospechan-del-impacto-de-un-segundo-asteroide 
+https://www.nationalgeographicla.com/ciencia/2022/08/extincion-de-los-dinosaurios-sospechan-del-impacto-de-un-segundo-asteroide
 Ilustrado por CLAUS LUNAU Science Source
 
 Own cenote Photo
 
-https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre 
+https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre
 ChatGPT
 
 ChatGPT
@@ -260,5 +308,3 @@ Claude
 ChatGPT
 
 ChatGPT
-
-
