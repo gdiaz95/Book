@@ -244,13 +244,26 @@
 - Credit / license: The Virgo Collaboration / CC0 1.0 (public domain dedication)
 - Accessed: 2026-12-11
 
+## Prob-1.png (Ch. 13, Fig. 13.1: two frames of a gas simulation in a box, thermometer at 25 °C in both)
+
+- Source: PhET Interactive Simulations, University of Colorado Boulder, "Gas Properties" (screenshots by the author)
+- URL: https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html
+- Credit / license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit "PhET Interactive Simulations, University of Colorado Boulder".
+- Accessed: 2026-12-11
+
+## Prob-2.png (Ch. 13, Fig. 13.2: face-down card with ace and king corners; turned over to the ace of spades, "It's a quantum card!")
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Prob-3.png (Ch. 13, Fig. 13.3: nervous man, coin flip, two outcomes: happy or bald)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
 ---
-
-https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html
-
-ChatGPT
-
-ChatGPT
 
 ChatGPT
 
