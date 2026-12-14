@@ -704,8 +704,6 @@ Still, no one has found anything measurable that points to free will. Look at wh
 A river shows what this looks like (Figure~\ref{fig:river}). No one steers the water. The slope of the valley and the rocks in its bed shape every turn and every rapid, and the river keeps its form for years. Its order comes from the rules alone. The brain may work the same way. Free will has one thing in its favor: it is hard to prove wrong, and that is why the debate stays open. But as we have seen, an idea earns its place in physics by being stated precisely enough to be proven wrong. Free will has not yet been stated that way. Until someone shows a mechanism in the brain that behaves differently from the ones we know, physics has no reason to add it.
 
 
-
-
 \chapter{Measurement, Noise, and Error}
 Measurement is the moment mathematics meets the world. Before measurement, a quantity lives only in thought. It can be named, arranged, and placed inside an equation. It behaves perfectly because nothing has touched it yet. But naming a quantity does not tell us its value. Something in the world has to answer for it.
 
@@ -818,118 +816,56 @@ This can be hard to judge, because life often gives us only one outcome. One pat
 Probability sharpens prediction by changing its target. Instead of ``this exact thing must happen,'' it says, ``under these conditions, outcomes must arrange themselves in this way.'' That is still a commitment, and it can still fail. Assumptions remain explicit. Predictions remain testable. Failure remains informative. Probability tells us what may vary and what must remain stable. It separates the unpredictable event from the predictable distribution. It is the mathematics of uncertainty with rules, what remains when the world refuses to give one exact answer, yet still refuses to become lawless.
 
 
-\chapter{When Models Break}
+\chapter{How Models Break}
 
-A model has limits because it has shape. It is not the world in miniature. It is a selected arrangement of variables, assumptions, and relations built to answer a particular question. That selection is what gives the model power. It narrows attention. It removes what would otherwise make the situation impossible to handle. But the same narrowing that makes a model useful also defines its boundaries. Every model is therefore a wager about relevance.
+As we saw early in the book, a model is a simplified picture of how something works, built to answer a particular question. It keeps some variables, assumptions, and relations, and leaves the rest out. That selection is what gives the model power. It is also where the model can fail. Every equation makes commitments: this influence can be neglected, that quantity stays fixed. When a model breaks, one of those commitments has stopped being true. This chapter is about how to notice that moment, and how to tell what kind of break it is.
 
-It says: these influences matter; these others do not; this quantity may be treated as fixed; this interaction may be ignored; this behavior may be approximated by a simpler form. When the wager is good, prediction becomes possible. The model becomes a dependable instrument. It lets us calculate before acting, compare before building, and reason before the outcome arrives. But no instrument is suited to every task. A thermometer cannot weigh a stone. A ruler cannot measure a fever. A model fails when asked to answer a question that lies outside the framework it was built to handle.
+A familiar joke in physics shows how far a model can simplify. Asked to model a cow, the physicist begins by assuming the cow is a sphere (Figure~\ref{fig:spherical_cow}). The joke works because it exaggerates a real habit. Physicists often begin with spheres because spheres are mathematically forgiving. They look the same in every direction. No side is special. A planet can be treated as a sphere when calculating its orbit. A star can be treated as a sphere when estimating its gravity. Even the Earth, with mountains, oceans, weather, and a bulging equator, is often modeled as a sphere when those details do not affect the question. The simplification is absurd when the question is about cows, but sensible when the question only needs an approximate size, mass, or gravitational effect. A model is allowed to distort reality, as long as the distortion does not damage its purpose.
 
-This failure is not always dramatic. More often, it begins as a small unease in the numbers. A predicted value misses by a little more than expected. Then again. Then in the same direction. The disagreement is not random enough to ignore, yet not large enough at first to overthrow the description. The model still seems useful. It still carries the memory of earlier success. That is what makes failure difficult to recognize.
-
-A familiar joke in physics says that, when asked to model a cow, the physicist begins by assuming the cow is a sphere. The joke works because it exaggerates a real habit. Physicists often begin with spherical models because spheres are mathematically forgiving. They have symmetry in every direction. No side is special. A planet can be treated as a sphere when calculating its orbit. A star can be treated as a sphere when estimating its gravity. Even the Earth, with mountains, oceans, weather, and a bulging equator, is often modeled as spherical when those details do not affect the question being asked. 
-
-\begin{figure}[h]
+\begin{figure}[t]
     \centering
     \includegraphics[width=0.65\linewidth]{images/Breaks-1.png}
     \caption{The physicist finds a realistic model: a spherical cow.}
     \label{fig:spherical_cow}
 \end{figure}
 
-The simplification is absurd when the question is about cows, but sensible when the question only needs an approximate size, mass, or gravitational effect. The joke teaches the central lesson: a model is allowed to distort reality, but only in ways that do not damage the purpose of the model.
+A break is rarely dramatic at first. More often, it begins as a small unease in the numbers. A predicted value misses by a little more than expected. Then again. Then in the same direction. The disagreement is too steady to ignore, yet not large enough to overthrow the model. The model still seems useful. It still carries the memory of earlier success. That is what makes a break difficult to recognize.
 
-A bad model is easy to abandon. A good model breaking at its edge is harder. The first sign is often a pattern in the error. Suppose a model predicts some measured quantity $y$, and the difference between observation and prediction is written as
+One way to see it is to look at the misses themselves. Suppose a model predicts some measured quantity $y$. The difference between what we observe and what the model predicts is called the residual:
 
 \[
 r = y_{\text{observed}} - y_{\text{predicted}} .
 \]
 
-If the model is adequate for the question being asked, these residuals may scatter without preference. Some are positive, some negative, with no persistent direction. But if the residuals begin to bend, accumulate, or grow with one of the variables, then the disagreement is no longer mere leftover uncertainty. It has acquired form. The error has become information. A model breaks when its omissions become visible.
+If the model is good enough for the question, the residuals scatter without preference. Some are positive, some negative, with no persistent direction. This is the noise we met earlier. But if the residuals begin to bend, pile up on one side, or grow with one of the variables, they are leaning. As with a biased scale, the lean points to something real. This time the bias lives in the model itself. The misses have taken a shape. A model breaks when what it left out becomes visible.
 
-One common failure occurs when a small influence stops being small. A force that could once be neglected begins to steer the outcome. A weak coupling between parts of a system begins to transmit motion, heat, charge, or pressure. A correction once buried beneath measurement uncertainty grows large enough to alter the result. The model did not fail because it had ignored something. All models ignore something. It failed because the ignored thing crossed the threshold from harmless to decisive.
+The first kind of break happens when a small influence stops being small. A force that could once be neglected begins to steer the outcome. A correction once buried beneath measurement uncertainty grows large enough to change the result. Every model ignores something. The break comes when the ignored thing crosses the line from harmless to decisive. This happens whenever conditions push a system into a new regime, a range of conditions where different effects take charge. A machine that behaves predictably at low speed may vibrate violently at high speed. A material that seems rigid under ordinary stress may bend, crack, or flow under larger loads. A fluid that moves smoothly at one speed may become turbulent, full of swirls, at another.
 
-This happens whenever conditions press a system into a new regime. A machine that behaves predictably at low speed may vibrate violently at high speed. A material that seems rigid under ordinary stress may bend, crack, or flow under larger loads. A fluid that moves smoothly at one velocity may become turbulent at another. The old description may still contain pieces of truth, but it no longer controls the behavior that matters most.
+Size can do the same. When a stone falls into a pond, a first useful model keeps only gravity and drag: gravity pulls the stone downward, and drag resists its motion through the water. Other effects can be ignored. But the same model fails for a water strider standing on the surface (Figure~\ref{fig:strider}). The insect is so light that the surface itself becomes decisive. Water molecules pull on each other, so the surface behaves like a thin stretched skin. This pull is called surface tension, and for the strider it matters more than anything else. The feather shows the same thing from the other side. As we saw with the hammer and the feather on the Moon, a simple gravity model says that all objects fall with the same acceleration, whatever their mass. On Earth, a feather drifts while a bowling ball drops. The gravity model has not failed. The experiment includes an influence the model left out: air resistance. For the ball, air is a small correction. For the feather, it decides everything. Remove the air, and the two fall side by side (Figure~\ref{fig:feather-bowl}).
 
-A simple contrast makes the point clear. When a stone falls into a pond, a first useful model may keep only gravity and drag: gravity pulls the stone downward, and drag resists its motion through the water. Other effects can be ignored without damaging the question. But the same model fails for a mosquito resting on the surface. The mosquito is light enough that the surface of the water itself becomes decisive, so the relevant model must capture surface tension rather than treating the surface as an unimportant detail.
-
-\begin{figure}[h]
+\begin{figure}[t]
     \centering
     \includegraphics[width=0.6\linewidth]{images/Breaks-2.png}
-    \caption{Water striders illustrate a regime where surface tension cannot be ignored. Their small weight allows the surface of the water to support them, so a model that keeps only gravity and drag would miss the effect that makes walking on water possible.}
-    \label{fig:mosquito}
+    \caption{A water strider standing on a pond. Its feet press small dents into the surface without breaking through. For an insect this light, surface tension cannot be ignored. A model that keeps only gravity and drag would miss the very effect that makes walking on water possible.}
+    \label{fig:strider}
 \end{figure}
 
-
-There is a difference between being approximately right and being wrong overall. Approximation fails gently when it leaves out a detail that remains secondary. Structural failure is different. It means the model has organized the world incorrectly for the situation at hand. The variables may still be measurable. The equations may still be solvable. The calculation may still be elegant. But the description no longer grips the mechanism producing the result.
-
-A second kind of failure appears when something treated as fixed begins to move. A constant in a model is often not a statement about eternity. It is a statement about stability under the conditions being considered. Resistance may be treated as constant until temperature changes it. A reaction rate may be treated as fixed until the environment alters it. A friction coefficient may remain useful until the surface wears down, becomes wet, or heats up under motion. The model says ``constant'' because, for a time, reality behaves as though the quantity is being held still.
-
-But stability is not permanence. It is a condition. Once that condition is lost, the constant becomes a hidden variable. It had been present all along, but compressed into a single number because nothing forced it to reveal itself. When the environment changes, the assumption fails. What had looked like one value unfolds into dependence.
-
-This kind of breakdown is especially dangerous because the model may continue to produce plausible answers. The symbols still arrange themselves correctly. The arithmetic still works. The equation has not changed its appearance. Only its contact with the world has weakened. It continues to calculate, but it calculates for a situation that no longer exists.
-
-A similar caution appears with energy conservation. On Earth, in ordinary experiments, energy is one of the most reliable quantities we track: it changes form, but the total remains accounted for. Yet this rule depends on the situation being stable in the right way. In the universe as a whole, under conditions very different from anything we can set up in a laboratory, there may be no single total energy that stays fixed in the same familiar sense. The local rule still works, but the broader assumption has reached its limit.
-
-A third kind of failure is more severe. The model may lack the right language altogether. In such cases, no adjustment of constants can repair it. No improved measurement will restore it. The difficulty is not that the parameters have been chosen poorly, but that the model has chosen the wrong things to describe.
-
-A map of roads cannot explain the flow of groundwater. A recipe cannot predict the politics of a dinner table. A model of a gas as independent particles cannot describe behavior in which collective motion dominates. A model that treats a population as interchangeable individuals may fail when memory, networks, or imitation begin to matter. The system has developed a structure that the original variables cannot express. When this happens, the model has reached a wall.
-
-It cannot be stretched into adequacy because the missing element is not a small correction. It is a new degree of freedom, a new constraint, a new way for the system to change. The description must be rebuilt around a different set of questions.
-
-This is why model failure must be read carefully. There are failures that ask for refinement, and failures that ask for replacement. Refinement keeps the framework and modifies its contents. Replacement changes the framework itself. Confusing these two responses wastes effort. One can spend years adjusting numbers inside a model whose basic form is no longer appropriate. The world is patient with such mistakes, but it is not forgiving. It keeps returning the discrepancy.
-
-In physics, this distinction appears again and again. Newtonian mechanics remains extraordinarily accurate when speeds are low compared with the speed of light $c$, and when gravitational fields are not extreme. Its success is not an illusion. It describes a real domain of the world with remarkable precision. Yet when velocities approach $c$, the assumptions beneath it no longer hold. Time and distance cannot be treated as universal backgrounds shared by all observers. The model does not become useless; it becomes bounded. A bounded model is not a failed model in the ordinary sense. It is a model whose authority has been located.
-
-This is one of the most important lessons in science. Later theories do not always annihilate earlier ones. Often, they explain why the earlier ones worked. They show that the older description was a limiting case, valid when certain quantities are small, certain conditions are stable, or certain interactions are weak. The older model survives inside the newer one, but with its claims reduced to their proper territory. This reduction is not humiliation. It is understanding.
-
-Newton's mechanics is approximate, but approximation does not mean weakness. It is accurate enough, under ordinary speeds and gravitational fields near Earth, to guide rockets through the atmosphere and into space. Relativity provides a deeper description, but Newton's model still works where its assumptions remain well-matched to the world.
-
-\begin{figure}[h]
+\begin{figure}[t]
     \centering
-    \includegraphics[width=0.9\linewidth]{images/Breaks-3.png}
-    \caption{Artemis II lifting off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on April 1, 2026. The mission shows the practical strength of bounded models: Newtonian mechanics is not the deepest description of motion, but under the conditions of rocket flight near Earth, it remains accurate enough to guide machines into space.}
-    \label{fig:artemis}
-\end{figure}
-
-A model that knows its domain is more trustworthy than one that claims universality without warrant. The danger lies in extending success beyond the conditions that produced it. A prediction that works in one range may fail in another. A relation that holds in one environment may distort another. A simplification that clarifies one problem may conceal the essential feature of the next.
-
-The failure begins when usefulness is mistaken for truth without boundaries. Mathematics sharpens this problem because it is internally obedient. Once assumptions are encoded, the consequences follow. The symbols do not hesitate. They do not notice that an ignored influence has become important. They do not sense that a constant has begun to drift. They do not object when a relation is carried beyond the regime where it was earned. Mathematics will carry a false assumption with the same discipline as a true one. That is why the responsibility lies with the modeler.
-
-This is why famous equations can be misleading when remembered only as formulas. Many people know $F = ma$, but the equation is not a universal sentence about all motion. It works when mass can be treated as constant, when speeds are far below the speed of light, and when the object can be described well enough as a single body responding to a net force. It does not describe a rocket losing mass as it burns fuel without modification, nor motion near light speed without a deeper framework. 
-
-People, therefore, have a responsibility to resist the habit of memorizing formulas as if memory were understanding. We must teach the conditions, assumptions, and failures of a relation, so that students learn to criticize a model rather than simply repeat it. A formula without its domain is not knowledge. It is only a symbol with authority.
-
-The equation can only unfold what has been placed inside it. If the wrong relationship is chosen, the resulting precision becomes a liability. The answer may be exact in form and misplaced in meaning. A number can have many decimal places and still describe the wrong situation.
-
-This is not a weakness of mathematics. It is the source of its honesty. Mathematics does not blur its commitments to protect us from embarrassment. It makes them explicit. A model that assumes independence will not secretly include dependence. A model that assumes linearity will not suddenly bend when the system bends. A model that assumes equilibrium will not represent instability unless instability has been built into it.
-
-The failure, when it comes, points back toward the assumption. This traceability matters. Without it, a model would be only a story with symbols. With it, the disagreement can be investigated. Which term is too small? Which parameter is drifting? Which variable is missing? Which boundary condition has changed? Which regime has been exceeded? The break becomes a diagnostic tool.
-
-The feather-and-bowling-ball experiment provides a clear example of failure, highlighting an assumption. A simple gravity model predicts that falling objects share the same acceleration, regardless of their mass. Ordinary experience seems to contradict that prediction, because a feather falls slowly while a heavy object drops quickly. The mismatch does not mean the gravity model has failed. It means the experiment includes an influence the model did not include: air resistance.
-
-\begin{figure}[h]
-    \centering
-    \includegraphics[width=0.65\linewidth]{images/Breaks-4.png}
-    \caption{In vacuum, the feather and the bowling ball fall at the same rate. Removing air resistance reveals what the simple gravity model assumed from the beginning: only gravity is acting.}
+    \includegraphics[width=0.7\linewidth]{images/Breaks-3.png}
+    \caption{In a vacuum, with no air at all, the feather and the bowling ball fall at the same rate. Removing air resistance reveals what the simple gravity model assumed from the beginning: only gravity is acting.}
     \label{fig:feather-bowl}
 \end{figure}
 
-A good model does not merely produce answers. It produces accountable errors. This is why the clearest models are often the most valuable, even when they are simple. Their assumptions are visible enough to be challenged. Their predictions are sharp enough to miss. Their failures have a location. A vague model can absorb almost any outcome by changing its interpretation after the fact. A precise model cannot. It must stand where it was placed.
+The second kind of break happens when something treated as fixed begins to move. A constant in a model is a promise of stability under the conditions being considered, and nothing more. Resistance may be treated as constant until temperature changes it. A friction coefficient, the number that says how strongly two surfaces grip each other, may remain useful until the surface wears down, becomes wet, or heats up. We met this already with the phone battery, whose rate of drain looked constant until the phone was used differently. The model says ``constant'' because, for a time, reality behaves as though the quantity is being held still. When conditions change, the hidden dependence comes out. What looked like one fixed value turns out to depend on something else. This break is dangerous because the model keeps producing plausible answers. The arithmetic still works. The equation looks the same. It simply calculates for a situation that no longer exists.
 
-There is dignity in such exposure. A model that can fail clearly participates in knowledge. It allows the world to answer back. It does not protect itself by becoming so flexible that nothing can contradict it. If reality disagrees, the disagreement has force. It can break the model open and reveal where the next description must begin.
+Even energy has this kind of limit. On Earth, energy is one of the most reliable quantities we track. It changes form, from motion to heat to light, but the total stays the same. Emmy Noether showed that this rule rests on a symmetry in time. Run an experiment on Monday or on Tuesday, and the rules are the same. Because nothing about the situation depends on when it happens, energy is conserved. The universe as a whole does not have this symmetry. It is expanding, so it is not the same from one moment to the next. Yesterday it was a little smaller than today. Without a symmetry in time, nothing guarantees that energy is conserved. Light that left a distant galaxy billions of years ago arrives stretched, carrying less energy than when it set out. That energy was not hidden or stored somewhere. There is simply no single total energy for the expanding universe that stays fixed. In a kitchen or a laboratory, energy is conserved as well as ever. Only the larger promise, made for the universe as a whole, has reached its limit.
 
-This is how failure becomes productive. The breakdown of a model is not simply the end of its usefulness. It may be the first clear sign that a deeper understanding is needed. An unexplained drift may reveal a hidden interaction. A stubborn residual may reveal a new particle, a missing force, or an unrecognized dependence. A repeated mismatch may show that the system is entering a regime where older assumptions no longer apply. The failed prediction is often the doorway.
+The third kind of break is the most severe. The model may lack the right language altogether. No adjustment of constants can repair it, and no better measurement will rescue it. The model is describing the wrong things. A map of roads cannot explain the flow of groundwater. A recipe cannot predict the politics of a dinner table. A model of a gas as independent particles cannot describe a tornado, where countless air molecules turn together. A model that treats a population as interchangeable individuals may fail when memory, networks, or imitation begin to matter. The system has developed a structure that the original variables cannot express. The missing piece is a new way for the system to change, and the description must be rebuilt around a different set of questions.
 
-But only if it is not dismissed too quickly. There is always a temptation to protect a familiar model by blaming the measurement, the apparatus, the sample, or the observer. Sometimes that blame is justified. Instruments fail. Data can be corrupted. Procedures can be careless. But when the same discrepancy survives correction, repetition, and scrutiny, it deserves attention. It may be the world insisting that the model has reached its edge.
+This is why a break must be read carefully. Some breaks ask for refinement. The first two kinds usually do: add back the small influence that grew, or let the constant become a variable. The framework stays, and only its contents change. Such a model was approximately right, and the missing detail can be put back. Other breaks ask for replacement. The third kind does. The model has organized the world incorrectly for the situation at hand. The equations may still be solvable and the calculation still elegant, yet the description no longer grips what is producing the result. Confusing these two responses wastes effort. One can spend years adjusting numbers inside a model whose basic form no longer fits. The world is patient with such mistakes, but it keeps returning the same mismatch.
 
-To recognize this edge requires restraint. One must neither abandon a model at the first sign of difficulty nor defend it after the evidence has turned against it. Both errors are common. One treats every fluctuation as a revolution. The other treats every anomaly as an inconvenience. Science advances between these temptations, holding models firmly enough to use them and loosely enough to let them break. The task is not to preserve the model. The task is to preserve contact with reality.
-
-This is also why model failure does not destroy confidence in mathematics. It protects it. Confidence becomes dangerous when it attaches to formulas as authority. It becomes reliable when it attaches to the disciplined process by which formulas are built, tested, limited, and revised. A failed model teaches that mathematics is not a spell laid over the world. It is a structured question asked of the world. The answer may be yes. The answer may be no. Both answers matter.
-
-When the answer is no, the question must change. A model breaks because the world contains more than the model allows. More interaction. More variation. More history. The failure is not evidence that reality is disorderly. It is evidence that the chosen description was too narrow for the phenomenon now being examined.
-
-That is not a defeat. It is the normal motion of understanding. We simplify in order to see. Then the world presses against the simplification. Where it holds, we gain a tool. Where it cracks, we gain a direction. The crack tells us what must be restored to the description, what must be measured differently, what must be allowed to vary, or what must be reconceived from the beginning.
-
-A model is successful when it gives us reliable command within its domain. It is mature when it reveals the boundary of that command. And it is scientifically valuable when, at the moment of failure, it does not collapse into confusion but points toward what it could not contain. Models break because reality exceeds them. That excess is the reason science continues.
+A break, then, is the world pointing to the commitment that failed. The residuals show where. The kind of break shows what to do: put back an influence, free a constant, or start again with new questions. Even the best models have such edges. Finding them is how we learn how far a model reaches.
 
 \chapter{What Equations Hide}
 
@@ -1059,8 +995,6 @@ Modern society depends on this discipline while often failing to teach it. Gener
 This book is an attempt to close that gap between use and understanding. Once people understand even the basic structure beneath technology, appreciation becomes possible. And with appreciation, science can become socially valuable rather than merely economically useful. Cultures that have valued science have often gained material power, medicine, infrastructure, communication, and wealth from it. That success has not automatically produced justice, equality, or public understanding. Poverty and inequality remain. But making science part of ordinary cultural understanding is one necessary beginning. A healthy society should not rely solely on the products of science. It should understand why they work, where they fail, and why they matter.
 
 Remembering this changes how we see the world around us. The ordinary becomes evidence of what disciplined reasoning and patient engineering can achieve when applied over long periods of time. The systems supporting modern life may be invisible most of the time. But they are among the clearest examples of mathematics, science, and engineering working together to shape the conditions of everyday existence.
-
-
 
 \chapter{AI as Inevitable Progress}
 % your text here
@@ -1586,9 +1520,10 @@ Perhaps that is what mathematics and physics ultimately give us: not a way to st
 \item[Figure~\ref{fig:gas}] PhET Interactive Simulations, University of Colorado Boulder, \textit{Gas Properties} (CC BY 4.0).
 \item[Figure~\ref{fig:card}] AI-generated image (ChatGPT).
 \item[Figure~\ref{fig:coinflip}] AI-generated image (ChatGPT).
+\item[Figure~\ref{fig:spherical_cow}] AI-generated image (ChatGPT).
+\item[Figure~\ref{fig:strider}] Credit pending.
+\item[Figure~\ref{fig:feather-bowl}] Credit pending.
 \end{description}
-
-
 
 % Old template bibliography (not cited anywhere in the book), kept commented out:
 %\begin{thebibliography}{99}

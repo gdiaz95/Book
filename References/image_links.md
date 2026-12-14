@@ -263,15 +263,35 @@
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
+## Breaks-1.png (Ch. 14, Fig. 14.1: scientist saying "Finally!" next to a spherical cow)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Breaks-2.png (Ch. 14, Fig. 14.2: water strider standing on the water surface)
+
+- Found via: Pinterest
+- URL: https://www.pinterest.com/pin/537335799271184823/
+- Credit / license: none stated. Credit pending.
+- Accessed: 2026-12-13
+
+## Breaks-3.png (Ch. 14, Fig. 14.3: feather and bowling ball falling side by side) — renamed from Breaks-4.png on 2026-12-13
+
+- Found via: Facebook group post
+- URL: https://www.facebook.com/groups/170302065952191/posts/277941118521618/
+- Related video: https://www.youtube.com/watch?v=E43-CfukEgs (vacuum-chamber drop)
+- Credit / license: none stated. Credit pending.
+- Accessed: 2026-12-13
+
+## Equations-4.png (Ch. 15: Artemis II liftoff, Launch Complex 39B, April 1, 2026) — renamed from Breaks-3.png on 2026-12-13; moves to Ch. 15 with the Newton section
+
+- Source: Space Explored, "For the first time in over 50 years, humans are on their way to the Moon"
+- URL: https://spaceexplored.com/2026/04/01/for-the-first-time-in-over-50-years-humans-are-on-their-way-to-the-moon/
+- Credit: Jared Sanders / Space Explored. License not stated; check before use (or use a NASA photo, which is public domain).
+- Accessed: 2026-12-13
+
 ---
-
-ChatGPT
-
-https://www.pinterest.com/pin/537335799271184823/
-
-https://spaceexplored.com/2026/04/01/for-the-first-time-in-over-50-years-humans-are-on-their-way-to-the-moon/  Image: Jared Sanders / Space Explored
-
-https://www.facebook.com/groups/170302065952191/posts/277941118521618/ video https://www.youtube.com/watch?v=E43-CfukEgs
 https://www.meisterdrucke.us/fine-art-prints/Giuseppe-Bezzuoli/1110330/Galileo-Galilei-Demonstrating-Law-of-Gravity-in-Presence-of-Giovanni-De%27-Medici.html
 
 ChatGPT
