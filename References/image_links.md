@@ -284,7 +284,7 @@
 - Credit / license: none stated. Credit pending.
 - Accessed: 2026-12-13
 
-## Equations-4.png (Ch. 15: Artemis II liftoff, Launch Complex 39B, April 1, 2026) — renamed from Breaks-3.png on 2026-12-13; moves to Ch. 15 with the Newton section
+## Equations-3.png (Ch. 15: Artemis II liftoff, Launch Complex 39B, April 1, 2026) — originally Breaks-3.png; moved to Ch. 15 with the Newton section and renamed 2026-12-16 (the bubble image is now Equations-4.png)
 
 - Source: Space Explored, "For the first time in over 50 years, humans are on their way to the Moon"
 - URL: https://spaceexplored.com/2026/04/01/for-the-first-time-in-over-50-years-humans-are-on-their-way-to-the-moon/
@@ -292,11 +292,25 @@
 - Accessed: 2026-12-13
 
 ---
-https://www.meisterdrucke.us/fine-art-prints/Giuseppe-Bezzuoli/1110330/Galileo-Galilei-Demonstrating-Law-of-Gravity-in-Presence-of-Giovanni-De%27-Medici.html
+## Equations-1.png (Ch. 15, Fig. 15.1: Bezzuoli fresco, Galileo demonstrating the inclined plane to Giovanni de' Medici)
 
-ChatGPT
+- Artwork: Giuseppe Bezzuoli, "Galileo Galilei Demonstrating the Law of Gravity in the Presence of Giovanni de' Medici" (c. 1840), Tribune of Galileo, Florence. Public domain.
+- Found via: Meisterdrucke (art-print seller)
+- URL: https://www.meisterdrucke.us/fine-art-prints/Giuseppe-Bezzuoli/1110330/Galileo-Galilei-Demonstrating-Law-of-Gravity-in-Presence-of-Giovanni-De%27-Medici.html
+- Credit / license: photograph rights unclear. Credit pending.
+- Accessed: 2026-12-16
 
-ChatGPT
+## Equations-2.png (Ch. 15, Fig. 15.2: fridge magnet tied by a thick band to the fridge and a thin string to Earth)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Equations-4.png (Ch. 15, Fig. 15.4: Earth inside a bubble labeled "ASSUMPTIONS") — was Equations-3.png until 2026-12-16
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
 
 ChatGPT
 
