@@ -312,11 +312,24 @@
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
-ChatGPT
+## Technology-1.png (Ch. 16, Fig. 16.1: capsule machine labeled "EXPERIMENT" with balls marked up or down arrows) — was Technology-3.png until 2026-12-16
 
-https://www.bizjournals.com/buffalo/news/2022/12/05/restaurants-technology-self-order-kiosks-robots.html
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
 
-ChatGPT
+## Technology-2.png (Ch. 16, Fig. 16.2: thermostat under a lamp reading 24 °C, set to 22 °C, person shivering) — was Technology-1.png until 2026-12-16
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Technology-3.png (Ch. 16, Fig. 16.3: cat-faced serving robot in a restaurant) — was Technology-2.png until 2026-12-16
+
+- Found via: Buffalo Business First (bizjournals.com), "Restaurants, technology, self-order kiosks, robots" (2022-12-05)
+- URL: https://www.bizjournals.com/buffalo/news/2022/12/05/restaurants-technology-self-order-kiosks-robots.html
+- Credit / license: news photo, rights reserved; photographer not recorded. Credit pending.
+- Accessed: 2026-12-16
 
 Table
 
