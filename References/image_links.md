@@ -343,11 +343,16 @@
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
-Equation
+## Read-1.jpg (Ch. 18, Fig. 18.1: Google Maps view of the area around Rice University, Houston)
 
-Google maps
+- Source: Google Maps screenshot, per original notes
+- Credit / license: Google permits use in print with attribution; credited as "Map data © Google."
+- Accessed: date unknown
 
-Korea picture
+## Read-2.jpg (Ch. 18, Fig. 18.2: Moonlight Rainbow Fountain, Banpo Bridge, Seoul, at night)
+
+- Source: photograph by the author
+- License: author's own; no credit line needed in Image Credits
 
 Fire taken from me
 
