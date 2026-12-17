@@ -331,11 +331,17 @@
 - Credit / license: news photo, rights reserved; photographer not recorded. Credit pending.
 - Accessed: 2026-12-16
 
-Table
+## AI-1.png (Ch. 17, Fig. 17.1: philosopher says "Oh my God, it's conscious"; programmer offers a copy of "consciousness" on a USB stick)
 
-ChatGPT
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
 
-ChatGPT
+## AI-2.png (Ch. 17, Fig. 17.2: manager says "Make it talk like a person", then "How do I know it's not a person?"; scientist at keyboard)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
 
 Equation
 
