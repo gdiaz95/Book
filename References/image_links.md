@@ -354,11 +354,25 @@
 - Source: photograph by the author
 - License: author's own; no credit line needed in Image Credits
 
-Fire taken from me
+## Science-1.jpg (Ch. 19, Fig. 19.1: wood fire in a home fireplace behind an iron screen)
 
-https://monmouthjetcenter.com/electric-aircrafts-the-future-of-aviation/3d-illustration-of-flight-evolution/
+- Source: photograph by the author ("Fire taken from me", per original notes)
+- License: author's own; no credit line needed in Image Credits
 
-https://www.newsweek.com/behind-curve-netflix-ending-light-experiment-mark-sargent-documentary-movie-1343362
+## Science-2.jpeg (Ch. 19, Fig. 19.2: 3D illustration of aircraft evolution, glider to cargo jet)
+
+- Found via: Monmouth Jet Center, "Electric aircrafts: the future of aviation"
+- URL: https://monmouthjetcenter.com/electric-aircrafts-the-future-of-aviation/3d-illustration-of-flight-evolution/
+- Original: Adobe Stock #295707899 (file name AdobeStock_295707899)
+- Credit / license: licensed stock image; a purchased Adobe Stock license is required for print. Credit pending.
+- Accessed: 2026-12-18
+
+## Science-3.png (Ch. 19, Fig. 19.3: diagram of the Behind the Curve light experiment, boards at 17 ft, light at 23 ft)
+
+- Found via: Newsweek, article on the ending of Behind the Curve (Netflix, 2018)
+- URL: https://www.newsweek.com/behind-curve-netflix-ending-light-experiment-mark-sargent-documentary-movie-1343362
+- Credit / license: news graphic, rights reserved. Credit pending.
+- Accessed: 2026-12-18
 
 https://www.youtube.com/watch?v=6nQhZWOdJ9k
 
