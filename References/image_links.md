@@ -374,14 +374,33 @@
 - Credit / license: news graphic, rights reserved. Credit pending.
 - Accessed: 2026-12-18
 
-https://www.youtube.com/watch?v=6nQhZWOdJ9k
+## Theory-1.png (Ch. 20, Fig. 20.1: finger pointing at a thin boundary layer in rock; iridium atom diagram and iridium metal)
 
-https://oem.com.mx/elsoldemexico/cultura/crater-de-chicxulub-el-dia-en-que-pemex-descubrio-el-meteorito-en-yucatan-que-acabo-con-los-dinosaurios-13082609 IEcologiaUNAM
+- Source: frame from the YouTube video "El mayor descubrimiento de la historia… se hizo en México" by Date un Vlog
+- URL: https://www.youtube.com/watch?v=6nQhZWOdJ9k
+- Credit / license: video frame, rights reserved. Credit pending.
+- Accessed: 2026-12-19
 
-https://www.nationalgeographicla.com/ciencia/2022/08/extincion-de-los-dinosaurios-sospechan-del-impacto-de-un-segundo-asteroide
-Ilustrado por CLAUS LUNAU Science Source
+## Theory-2.png (Ch. 20, Fig. 20.2: artist's painting of the freshly formed Chicxulub crater)
 
-Own cenote Photo
+- Found via: El Sol de México, "Cráter de Chicxulub: el día en que Pemex descubrió el meteorito en Yucatán…", image credited to IEcologiaUNAM
+- URL: https://oem.com.mx/elsoldemexico/cultura/crater-de-chicxulub-el-dia-en-que-pemex-descubrio-el-meteorito-en-yucatan-que-acabo-con-los-dinosaurios-13082609
+- Original: probably Detlev van Ravenswaay / Science Photo Library (to verify)
+- Credit / license: rights reserved. Credit pending.
+- Accessed: 2026-12-19
+
+## Theory-3.png (Ch. 20, Fig. 20.3: artist's cross-section of the impact, rock walls and giant waves)
+
+- Found via: National Geographic en Español, "Extinción de los dinosaurios: sospechan del impacto de un segundo asteroide" (2022-08)
+- URL: https://www.nationalgeographicla.com/ciencia/2022/08/extincion-de-los-dinosaurios-sospechan-del-impacto-de-un-segundo-asteroide
+- Credit: illustration by Claus Lunau / Science Source
+- Credit / license: rights reserved. Credit pending.
+- Accessed: 2026-12-19
+
+## Theory-4.jpg (Ch. 20, Fig. 20.4: cenote in the Yucatán, clear water, hanging roots)
+
+- Source: photograph by the author ("Own cenote Photo", per original notes)
+- License: author's own; no credit line needed in Image Credits
 
 https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre
 ChatGPT
