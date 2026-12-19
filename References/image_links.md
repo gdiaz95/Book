@@ -402,10 +402,24 @@
 - Source: photograph by the author ("Own cenote Photo", per original notes)
 - License: author's own; no credit line needed in Image Credits
 
-https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre
-ChatGPT
+## Honesty-1.jpg (Ch. 21, Fig. 21.1: oval black-and-white portrait of Georges Lemaître in clerical collar)
 
-ChatGPT
+- Found via: Wikipedia, "Georges Lemaître"
+- URL: https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre
+- Credit / license: old photograph, probably public domain; verify on the file's Wikimedia page. License to verify.
+- Accessed: 2026-12-19
+
+## Honesty-2.png (Ch. 21, Fig. 21.2: scientist says Earth was not created in seven days; priest with Bible says you don't have to take it literally)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Honesty-3.png (Ch. 21, Fig. 21.3: Evolution cloud held by seven ropes of evidence; weak claim on one fraying rope)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
 
 Claude
 
