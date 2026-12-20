@@ -421,8 +421,21 @@
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
-Claude
+## Awareness-1.png (Ch. 22, Fig. 22.1: dark rectangle for Earth's history with a thin bright line in the lower right corner for human existence)
 
-ChatGPT
+- Source: created with Claude (AI), per original notes; line recolored to #02D7F7 by the author on 2026-12-20
+- License: AI-assisted; credited as "Created with Claude (AI); edited by the author."
+- Created: date unknown
 
-ChatGPT
+## Awareness-2.png (Ch. 22, Fig. 22.2: man with a small key says it only opens that tiny restroom; desperate man says it means the world to him)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
+## Awareness-3.png (Ch. 22, Fig. 22.3: lone figure at a mountain lake under the Milky Way; Maxwell's equations, law of reflection, and an EM wave in the reflection)
+
+- Source: generated with ChatGPT (AI image), per original notes
+- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- Created: date unknown
+
