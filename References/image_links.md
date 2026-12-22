@@ -1,32 +1,37 @@
 ## Counting-1.png (Ch. 1, Fig. 1.1: one-to-one correspondence)
 
-- Source: "Early Counting Systems," *Mathematics for the Liberal Arts*, Lumen Learning (Figure 1, tally sticks matched to horses)
-- URL: https://courses.lumenlearning.com/wmopen-mathforliberalarts/chapter/early-counting-systems/
-- Original course: *Mathematics for the Liberal Arts I*, Extended Learning Institute of Northern Virginia Community College
-- License: CC BY (stated for the page text). No separate credit or license is given for the image itself.
-- Accessed: 2026-11-30
+- Source: ChatGPT image generation (OpenAI), made by the author, 2026-12-21. Replaces the earlier version taken from "Early Counting Systems," *Mathematics for the Liberal Arts*, Lumen Learning, whose horse clip art had no stated image license.
+- Files: `images/color/Counting-1.png` (1132x1389 px, 862 ppi in print), `images/black-white/Counting-1.png` (grayscale).
+- License: OpenAI's terms assign output rights to the user. Note: the horse closely follows the old clip-art design.
+- Credits line: "AI-generated image (ChatGPT)."
 
 ## Counting-2.png (Ch. 1, Fig. 1.2: Maya numerals 0–19)
 
-- Source: "Maya Number System," Planet Archaeology (Fig. 2.1, "Maya numerals - bar-and-dot notation")
-- URL: https://planetarchaeology.co.uk/maya-number-system/
-- Author: Dr Patrice Bonnafoux. The site credits all illustrations to him "unless otherwise stated," and this one has no other credit.
-- License: none stated. Page footer: "© 2026 Planet Archaeology Ltd." Permission needed to reprint, or redraw (the chart is easy to recreate).
-- Accessed: 2026-11-30
+- Source: "Maya.svg," Wikimedia Commons (lead image of the Wikipedia article "Maya numerals")
+- URL: https://commons.wikimedia.org/wiki/File:Maya.svg
+- Authors: Neuromancer2K4 (original PNG, 2005); vector by Bryan Derksen (2006)
+- License: CC BY-SA 3.0 (dual-licensed with GFDL 1.2+). Credit required; adaptations share alike.
+- Changes: rendered HD and columns spread apart to a 4:3 layout; glyphs unchanged.
+- Files: `images/color/Counting-2.png` (2400x1800 px, 914 ppi in print), `images/black-white/Counting-2.png` (grayscale).
+- Replaces: earlier version from Planet Archaeology (Patrice Bonnafoux, © Planet Archaeology Ltd., no license).
+- Accessed: 2026-12-21
 
-## Counting-3.png (Ch. 1, Fig. 1.3: stars, gas and dust in a galaxy)
+## Counting-3.png (Ch. 1, Fig. 1.3: stars, gas and dust in a nebula)
 
-- Source: New Scientist, "Strange fast-moving clouds of gas may be suffocating the Milky Way"
-- URL: https://www.newscientist.com/article/2252097-strange-fast-moving-clouds-of-gas-may-be-suffocating-the-milky-way/
-- Author / date / image credit: TODO, could not be retrieved automatically (site blocks fetching). Check the photo credit line under the image.
-- Note: the image looks like a Hubble Space Telescope photo. If the credit is ESA/Hubble & NASA, the original is CC BY 4.0 and can be cited directly from esahubble.org instead of New Scientist.
-- License: TODO
-- Accessed: 2026-11-30
+- Source: "A Section of the Carina Nebula (C92)," NASA Science, Hubble image
+- URL: https://science.nasa.gov/image-detail/hubble_carinanebula_mosaic_4_crop_cont_flatcrop3_cont_v25/
+- Credit: NASA, ESA, and A. Kraus (University of Texas at Austin); Processing: Gladys Kober (NASA/Catholic University of America)
+- License: NASA Hubble imagery, free to use with credit (NASA media usage guidelines).
+- Changes: cropped top and bottom to the old figure's ratio (987:527).
+- Files: `images/color/Counting-3.png` (3073x1641 px), `images/black-white/Counting-3.png` (grayscale).
+- Replaces: an unidentified Hubble image of the Large Magellanic Cloud found via New Scientist (credit never confirmed).
+- Accessed: 2026-12-21
 
 ## Model-1.png (Ch. 2, Fig. 2.1: two water drops merging)
 
 - Source: generated with ChatGPT (AI image), per original notes
-- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- License: AI-generated; OpenAI's terms assign output rights to the user.
+- Files: `images/color/Model-1.png` (1536x1024 px, 585 ppi in print, no upscale needed), `images/black-white/Model-1.png` (grayscale).
 - Created: date unknown
 
 ## Model-2.png (Ch. 2, Fig. 2.2: phases of a total solar eclipse, nine-photo composite)
@@ -136,13 +141,13 @@
 - License: TODO confirm. The Symmetry page blocks automated fetching. ATLAS public event displays are generally released under CC BY 4.0 with credit "ATLAS Experiment © CERN"; check the ATLAS public results page or CERN Document Server for this event.
 - Accessed: 2026-12-06
 
-## Change-1.png (Ch. 8, Fig. 8.2: man by a "Manhattan" sign, ride-app car says "I'm here in Brooklyn!")
+## Change-1.png (Ch. 8, Fig. 8.1: function as a claw machine, input 4, output 16)
 
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
 
-## Change-2.png (Ch. 8, Fig. 8.1: function as a claw machine, input 4, output 16)
+## Change-2.png (Ch. 8, Fig. 8.2: man by a "Manhattan" sign, ride-app car says "I'm here in Brooklyn!")
 
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
@@ -284,14 +289,6 @@
 - Credit / license: none stated. Credit pending.
 - Accessed: 2026-12-13
 
-## Equations-3.png (Ch. 15: Artemis II liftoff, Launch Complex 39B, April 1, 2026) — originally Breaks-3.png; moved to Ch. 15 with the Newton section and renamed 2026-12-16 (the bubble image is now Equations-4.png)
-
-- Source: Space Explored, "For the first time in over 50 years, humans are on their way to the Moon"
-- URL: https://spaceexplored.com/2026/04/01/for-the-first-time-in-over-50-years-humans-are-on-their-way-to-the-moon/
-- Credit: Jared Sanders / Space Explored. License not stated; check before use (or use a NASA photo, which is public domain).
-- Accessed: 2026-12-13
-
----
 ## Equations-1.png (Ch. 15, Fig. 15.1: Bezzuoli fresco, Galileo demonstrating the inclined plane to Giovanni de' Medici)
 
 - Artwork: Giuseppe Bezzuoli, "Galileo Galilei Demonstrating the Law of Gravity in the Presence of Giovanni de' Medici" (c. 1840), Tribune of Galileo, Florence. Public domain.
@@ -305,6 +302,13 @@
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
+
+## Equations-3.png (Ch. 15: Artemis II liftoff, Launch Complex 39B, April 1, 2026) — originally Breaks-3.png; moved to Ch. 15 with the Newton section and renamed 2026-12-16 (the bubble image is now Equations-4.png)
+
+- Source: Space Explored, "For the first time in over 50 years, humans are on their way to the Moon"
+- URL: https://spaceexplored.com/2026/04/01/for-the-first-time-in-over-50-years-humans-are-on-their-way-to-the-moon/
+- Credit: Jared Sanders / Space Explored. License not stated; check before use (or use a NASA photo, which is public domain).
+- Accessed: 2026-12-13
 
 ## Equations-4.png (Ch. 15, Fig. 15.4: Earth inside a bubble labeled "ASSUMPTIONS") — was Equations-3.png until 2026-12-16
 
@@ -438,4 +442,3 @@
 - Source: generated with ChatGPT (AI image), per original notes
 - License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
 - Created: date unknown
-
