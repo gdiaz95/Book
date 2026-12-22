@@ -71,26 +71,33 @@
 
 ## Scale-1.png (Ch. 4, Fig. 4.1: beach from above + one magnified grain)
 
-- Composite of two images (per original notes: Science Friday + Gemini).
-- Left (beach): likely generated with Gemini (AI image). TODO confirm.
-- Right (single grain): most likely Gary Greenberg's photo of Moon sand from the Sea of Tranquility, magnified 520 times. Caption on the source: "Moon sand collected from the Sea of Tranquility. Magnified 520 times. (This image was first published in Microscopy and Microanalysis in 2011)". Credit: "Gary Greenberg/The Secrets of Sand". Matched by caption, TODO confirm visually.
-  - Found in: Chau Tu, "The Sands Of Earth, And Beyond," Science Friday, August 3, 2016. URL: https://www.sciencefriday.com/articles/the-sands-of-earth-and-beyond/
-  - License: none stated, © Gary Greenberg. Permission needed (or replace with a freely licensed sand-grain micrograph).
-- Accessed: 2026-12-03
+- Composite of two images, combined by the author.
+- Left (beach): generated with Gemini (AI image), per original notes. Credits line: "Beach: AI-generated image (Gemini)."
+- Right (single grain): Alexander Klepnev, "Песчинки-1. Желтый строительный песок" (sand grains of yellow building sand; microscope Lumam R-8, multifocal stacking), 2018-06-24, Wikimedia Commons
+  - URL: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%81%D1%87%D0%B8%D0%BD%D0%BA%D0%B8-1._%D0%96%D0%B5%D0%BB%D1%82%D1%8B%D0%B9_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%81%D0%BE%D0%BA.jpg
+  - License: CC BY 4.0 (credit required). Changes: cropped to one grain (last row, second column of the 6x6 grid).
+- Files: `images/color/Scale-1.png` (4250x1800 px), `images/black-white/Scale-1.png` (grayscale).
+- Replaces: Gary Greenberg's Moon-sand photo (© Gary Greenberg, The Secrets of Sand, no license). Caption no longer mentions the Moon or "520 times".
+- Accessed: 2026-12-22
 
-## Scale-2.png (Ch. 4, Fig. 4.2: bacterium on a chip, 2003 vs 2025 transistor, virus)
+## Scale-2.png (Ch. 4, Fig. 4.2: bacterium on a chip, 2003 vs 2027 transistor, virus)
 
-- Own illustration, based on an idea from Marques Brownlee, "I shrunk down into an M5 chip," YouTube (MKBHD). Credited in the Image Credits section at the end of the book.
+- Source: generated with ChatGPT by the author, 2026-12-22, based on an idea from Marques Brownlee, "I shrunk down into an M5 chip," YouTube (MKBHD)
 - Video URL: https://www.youtube.com/watch?v=Jh9pFp1oM7E
-- TODO: the file currently in images/ is a screenshot from the video, used as a placeholder. Replace with the self-made version before publishing.
-- Accessed: 2026-12-03
+- Credits line: "AI-generated image (ChatGPT), based on an idea from the video ``I shrunk down into an M5 chip'' by Marques Brownlee (MKBHD, YouTube)."
+- Files: `images/color/Scale-2.png` (1670x942 px, 449 ppi in print), `images/black-white/Scale-2.png` (grayscale).
+- Replaces: the placeholder screenshot from the video.
+- Accessed: 2026-12-03 (video); image made 2026-12-22
 
 ## Scale-3.png (Ch. 4, Fig. 4.3: Everest from the air + Earth from space)
 
-- Left (Everest): "Mount Everest as seen from Drukair2 PLW edit.jpg", Wikimedia Commons, derived from a photo by shrimpo1967 (2006). License: CC BY-SA 2.0, attribution required ("shrimpo1967, CC BY-SA 2.0"), and the derived figure should carry the same license note.
+- Left (Everest): "Mount Everest as seen from Drukair2 PLW edit.jpg", Wikimedia Commons, photo by shrimpo1967, derivative (edit) by Papa Lima Whiskey 2. License: CC BY-SA 2.0; credit both names and note changes (cropped, combined with the Earth image). Original file 2971x1615 px (enlarged about 1.27x in the figure, about 1160 ppi effective).
   - URL: https://en.wikipedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg
 - Right (Earth): "Earth from Space," NASA Earth Observatory, Image of the Day, October 17, 2000. Credit: "Image created by Reto Stöckli, Nazmi El Saleous, and Marit Jentoft-Nilsen, NASA GSFC." NASA imagery is generally free to use with credit.
   - URL: https://science.nasa.gov/earth/earth-observatory/earth-from-space-885/
+  - Original file: modis_wonderglobe_lrg.jpg, 4096x4096 px (checked 2026-12-22: same image, Moon included). Cropped.
+- Credits line: "Everest: shrimpo1967, edited by Papa Lima Whiskey 2, CC BY-SA 2.0, via Wikimedia Commons, cropped. Earth: Reto Stöckli, Nazmi El Saleous, and Marit Jentoft-Nilsen, NASA Goddard Space Flight Center, cropped."
+- Files: `images/color/Scale-3.png` (5816x2048 px, 1477 ppi in print), `images/black-white/Scale-3.png` (grayscale).
 - Accessed: 2026-12-03
 
 ## Relate-1.pdf (Ch. 5, Fig. 5.1: tested vs. untested range for a = b)
