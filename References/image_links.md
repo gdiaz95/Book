@@ -34,34 +34,40 @@
 - Files: `images/color/Model-1.png` (1536x1024 px, 585 ppi in print, no upscale needed), `images/black-white/Model-1.png` (grayscale).
 - Created: date unknown
 
-## Model-2.png (Ch. 2, Fig. 2.2: phases of a total solar eclipse, nine-photo composite)
+## Model-2.png (Ch. 2, Fig. 2.2: phases of a total solar eclipse, 17-photo composite)
 
-- Source: "Why Isn't There an Eclipse Every Month?" (page 2, "Solar Eclipses"), *Bringing the Universe to America's Classrooms*, GBH / PBS LearningMedia
-- URL: https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/2
-- Credits page: https://lsintspl3.wgbh.org/en-us/lesson/buac18-il-noeclipsemonthly/credits/
-- Credit line: "©2018 WGBH Educational Foundation. All Rights Reserved. Rick Fienberg / TravelQuest International / Wilderness Travel"
-- License: All Rights Reserved. Permission needed from GBH or the photographer, or replace with a freely licensed eclipse sequence (e.g. NASA, public domain).
-- Accessed: 2026-12-01
+- Source: NASA Glenn Research Center, photo ID GRC-2024-C-02657, via Wikimedia Commons
+- URL: https://commons.wikimedia.org/wiki/File:This_composite_image_of_seventeen_images_shows_the_progression_of_a_total_solar_eclipse_at_the_NASA%27s_Glenn_Research_Center_in_Cleveland%2C_Ohio_on_Monday%2C_April_8%2C_2024_A_total_solar_eclipse_swept_across_a_narrow_po_%28GRC-2024-C-02657%29.jpg
+- Photographer: Jordan Salkin (NASA/GRC). Taken April 8, 2024, Cleveland, Ohio.
+- License: public domain (NASA). Credit given as courtesy.
+- Changes: cropped to the row of phases (empty sky above and below removed); downscaled from 15000 to 6000 px wide.
+- Files: `images/color/Model-2.png` (6000x1160 px), `images/black-white/Model-2.png` (grayscale).
+- Replaces: the GBH / PBS LearningMedia eclipse sequence (Rick Fienberg / TravelQuest International / Wilderness Travel, © 2018 WGBH, All Rights Reserved).
+- Accessed: 2026-12-22
 
 ## Quantities_1.png (Ch. 3, Fig. 3.1: faded apple labeled 0.2 kg)
 
 - Source: generated with ChatGPT (AI image), per original notes
-- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- License: AI-generated; OpenAI's terms assign output rights to the user. Credits line: "AI-generated image (ChatGPT)."
+- Files: `images/color/Quantities_1.png` (1024x1024 px, 585 ppi in print, no upscale needed), `images/black-white/Quantities_1.png` (grayscale).
 - Created: date unknown
 
 ## Quantities_2.png (Ch. 3, Fig. 3.2: box with rotation arrows)
 
 - Source: generated with ChatGPT (AI image), per original notes
-- License: AI-generated; check OpenAI's terms on use of generated images. Consider stating "AI-generated image" in the credits.
+- License: AI-generated; OpenAI's terms assign output rights to the user. Credits line: "AI-generated image (ChatGPT)."
+- Files: `images/color/Quantities_2.png` (1024x1024 px, 468 ppi in print, no upscale needed), `images/black-white/Quantities_2.png` (grayscale).
 - Created: date unknown
 
 ## Quantities_3.png (Ch. 3, Fig. 3.3: two people on the same side of a 6/9, both saying "6")
 
+- Source: generated with ChatGPT by the author, 2026-12-22, after the 6/9 comic attributed to Russian artist Igor Vorobyov ("purportedly" 1972)
 - Found via: Phillip Hamilton, "Does This Meme Show A Six Or A Nine? The Answer To The Viral Debate Explained," Know Your Meme, March 22, 2024
 - URL: https://trending.knowyourmeme.com/editorials/guides/does-this-meme-show-a-six-or-a-nine-the-answer-to-the-viral-debate-explained
-- This figure is our own redraw, based on the 6/9 comic. The article attributes the original strip to Russian artist Igor Vorobyov, "purportedly" from 1972.
-- Credit suggestion: "Redrawn after the 6/9 comic attributed to Igor Vorobyov (c. 1972)."
-- Accessed: 2026-12-02
+- Credits line: "AI-generated image (ChatGPT), after the 6/9 comic attributed to Igor Vorobyov (c. 1972)."
+- Files: `images/color/Quantities_3.png` (1536x1024 px, 585 ppi in print), `images/black-white/Quantities_3.png` (grayscale).
+- Replaces: the earlier black-and-white version that copied the original drawing.
+- Accessed: 2026-12-02 (article); image made 2026-12-22
 
 ## Scale-1.png (Ch. 4, Fig. 4.1: beach from above + one magnified grain)
 
